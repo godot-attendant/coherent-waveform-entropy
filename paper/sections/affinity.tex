@@ -1,0 +1,56 @@
+\clearpage
+\section{Opposite curvatures and a uniform boundary cost}\label{sec:affine}
+\lheadp{Two slopes.}
+Write $\cost_1$ for pinching by the first sign.
+By \eqref{eq:cut}, $M_1=I/2$ and additivity of entropy on normalized tensor factors,
+\begin{equation}\label{eq:curvature}
+ \cost_1(G_{n+1})=1-u_n,\qquad \cost_1(M_{n+1})=1-v_n .
+\end{equation}
+Appending a letter by \eqref{eq:append} commutes with recording the first sign.
+Lemma~\ref{lem:cost} therefore gives $u_{n+1}\ge u_n$.
+Pinching $G_{n+1}$ at its endpoint decreases the first-sign cost, giving $u_n\le v_n$.
+Finally, pinching $M_{n+2}$ after letter $n+1$ yields $M_{n+1}\otimes M_1$.
+Its first-sign cost is $1-v_n$, at most $1-v_{n+1}$. This gives the three weak inequalities.
+
+\lheadp{A bound independent of length.}
+Split the last segment in a different direction,
+\begin{equation}\label{eq:last}
+ Q(p,q)=\tfrac34q^2+\tfrac14(2p+q)^2 .
+\end{equation}
+Then $G_n=R\odot K_\beta(e)$ for $n\ge1$, with $R\succeq0$.
+Indeed the remaining factor is the earlier Gram matrix tensored with the all-ones matrix
+divided by two, multiplied entrywise by a Gaussian in the coordinate $2p_{n-1}+p_n$.
+On the set of \emph{distinct} integer counts, each row sum of $K_\beta$
+is at most $\Theta(\beta)$. Symmetry and $2xy\le x^2+y^2$ give
+$K_\beta\preceq\Theta(\beta)I$ there. Pulling back along $e$ replaces $I$ by the
+equal-count mask. Multiplying by $R$ entrywise and using \eqref{eq:cost} yields
+\begin{equation}\label{eq:bound}
+ G_n\preceq\Theta(\beta)M_n,\qquad 0\le D_n\le C_h.
+\end{equation}
+A row sum taken directly over words would include binomial multiplicities.
+
+\lheadp{Passage to the limit.}
+Let $r=\sup_n u_n$. All $u_i\le v_j$ by the three order relations, so $u_n\le r\le v_n$.
+The sequences $nr-S_n$ and $T_n-nr$ increase from zero, and their sum is $D_n\le C_h$.
+They converge to finite $b,c$ with $b+c\le C_h$.
+Their shortfalls from these limits are the errors in \eqref{eq:affine}.
+Division by $n$ identifies the unique slope, and subtraction identifies both intercepts.
+Writing $w_n=v_n-u_n$, we have $w_n\downarrow0$ because the nonnegative decreasing
+terms sum to $\lim_n D_n=b+c$. In particular $(n+1)w_n\le D_{n+1}$,
+which proves the width bound in \eqref{eq:inc}. One can also recover the constants separately,
+\begin{equation}\label{eq:double}
+ b=\lim_{n\to\infty}(S_{2n}-2S_n),\qquad
+ c=\lim_{n\to\infty}(2T_n-T_{2n}).
+\end{equation}
+
+\lheadp{Strict signs.}
+Full rank gives $r\ge S_1>0$. The two words $+-$ and $-+$ have the same endpoint
+and a nonzero overlap. Pinching $M_2$ by the first letter therefore strictly increases
+entropy, so $T_2<2$ and $r\le v_1<1$. Hence $c\ge1-r>0$.
+
+To show $b>0$, let $s=i-j$ be the indicator difference and write $Q(p,p+s)=3p^2/4+(s+3p/2)^2$.
+When appending the second letter, the factor from $3p^2/4$ sends $G_1$ to
+$A'=\alpha G_1+(1-\alpha)M_1$ with $\alpha=\ee^{-3a/4}<1$.
+The remaining Gaussian defines a trace-preserving append map commuting with the first record.
+By convexity, $1-u_1\le\cost_1(A')\le\alpha\cost_1(G_1)<1-u_0$,
+since $G_1$ has a nonzero off-diagonal entry. Thus $S_2>2S_1$ and $b\ge r-S_1>0$.

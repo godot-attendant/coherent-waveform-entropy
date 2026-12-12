@@ -1,0 +1,65 @@
+\clearpage
+\section{A convergent pair of bounds for the intercept sum}\label{sec:envelope}
+We show that the upper bounds $F_n$ in \eqref{eq:fourier} themselves decrease to $b+c$.
+The mechanism is related to the constant-output component of a channel in
+\cite[Proposition~III.2]{chen}. The argument below uses finite matrices and circle averages.
+It also yields a second proof of the exponential estimate.
+
+\begin{prop}\label{prop:fourier}
+For every $h>0$ and $n\ge1$,
+\begin{equation}\label{eq:pair}
+ F_{n+1}\le\delta_h D_n+q_h F_n,\qquad
+ 0\le F_n-D_n\le(F_1-D_1)q_h^{\,n-1}\le R_h q_h^{\,n-1}.
+\end{equation}
+\end{prop}
+\begin{proof}
+Restore the subscript $n$ on $Z$ and write $V_n(t)=U_n(t)^*W_nU_n(t)$.
+By coefficient selection, $\avg{Z_n}=G_n$ and $\avg{V_n}=M_n$. Appendix~\ref{sec:fourier}
+and $\avg{\Tr Z_n}=1$ give
+\[
+ F_n=\avg{\Drel{Z_n(t)}{V_n(t)}}=\avg{\Drel{Z_n(t)}{G_n}},\qquad
+ D_n=\Drel{\avg{Z_n}}{\avg{V_n}}.
+\]
+By \eqref{eq:kernel}, $Z_n(t)\preceq\Theta(\beta)G_n$ because $k_\beta\le\Theta(\beta)$
+on the real axis. Operator monotonicity of the logarithm bounds the second integrand
+by $C_h\Tr Z_n(t)$, giving $F_n\le C_h$.
+
+Prepend bits $i,j\in\{0,1\}$ and write $\Delta=i-j$. The first step changes $d$ to $d+\Delta$.
+Define a two-by-two kernel
+\begin{equation}\label{eq:transport}
+ K_{ij}(t,s)=\frac12\sum_{d\in\Z}
+  \ee^{-a[3(d+\Delta/2)^2+\Delta^2/4]}\,\ee^{\ii dt-\ii(d+\Delta)s}.
+\end{equation}
+For $X_n=Z_n$ and $X_n=V_n$ alike,
+\[
+ X_{n+1}(t)=\avg{K(t,s)\otimes X_n(s)}_s,\qquad
+ \avg{\Tr K(t,s)}_t=1.
+\]
+The integral for $Z_n$ selects coefficient $d+\Delta$. For the suffix entry $(u,v)$ of
+$V_n$ it imposes $d+\Delta=e(v)-e(u)$, the correct offset for the extended words.
+
+To bound $K$, put $w_\ell=t-s-2\pi\ell$ and
+$g(w)=\sqrt{\pi/(3a)}\,\ee^{-w^2/(12a)}$. Computing Fourier coefficients as in
+\eqref{eq:kernel} gives
+\[
+ K_{ij}(t,s)=\tfrac12\ee^{-a\Delta^2/4}
+     \sum_{\ell\in\Z}g(w_\ell)\ee^{-\ii\Delta(s+w_\ell/2)}.
+\]
+Each matrix summand is a scalar $g(w_\ell)$ times $\kappa I/2$ plus a complementary
+weight $1-\kappa$ on a pure equatorial qubit, with the same scalar factor.
+Even and odd $\ell$ give orthogonal qubits. The weights sum to $k_{3a}(t-s)>L(3a)$.
+The separate parity sums are $\tfrac12 k_\beta((t-s)/2)$ and
+$\tfrac12 k_\beta((t-s)/2-\pi)$, both strictly above $L(\beta)/2$.
+Hence $K=\delta_h I/2+q_h K'$ with $K'\succ0$ and $\avg{\Tr K'}_t=1$.
+
+The constant part yields $(I/2)\otimes G_n$ and $(I/2)\otimes M_n$.
+Apply joint convexity to this split and to the circle average, using
+$\Drel{P\otimes X}{P\otimes Y}=(\Tr P)\Drel X Y$. This gives
+\[
+ \Drel{Z_{n+1}(t)}{V_{n+1}(t)}
+ \le \delta_h D_n+ q_h\avg{\Tr K'(t,s)\,\Drel{Z_n(s)}{V_n(s)}}_s .
+\]
+The individual divergences need not be positive for unequal traces. Averaging in $t$ eliminates the factor $\Tr K'(t,s)$ exactly, giving the first inequality
+of \eqref{eq:pair}. Subtract $D_{n+1}\ge D_n$ and iterate. Since $F_n\ge D_n$, the first
+inequality also implies $F_{n+1}\le F_n$.
+\end{proof}

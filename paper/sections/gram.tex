@@ -1,0 +1,54 @@
+\clearpage
+\section{Integral, Gram matrix and concatenation}\label{sec:gram}
+Let $p_j(x)$ count the up steps among the first $j$ letters, with $p_0=0$.
+For two words put $d_j=d+p_j(x)-p_j(y)$.
+The integer $d$ is an optional initial offset in units of $2h$. On a segment with $p=d_{j-1}$
+and $q=d_j$, the amplitude difference interpolates between $2hp$ and $2hq$. Therefore
+\begin{equation}\label{eq:segment}
+ \frac12\int_0^h [2hp+2t(q-p)]^2\,\dd t=a\,Q(p,q),\qquad Q(p,q)=p^2+pq+q^2 .
+\end{equation}
+Write $E_d(x,y)=\sum_{j=1}^n Q(d_{j-1},d_j)$. Define the pinching map
+$(P_f A)_{xy}=\1_{\{f(x)=f(y)\}} A_{xy}$ for any finite list of labels $f$.
+Equation~\eqref{eq:overlap} gives the two weighted Gram matrices
+\begin{equation}\label{eq:gram}
+ G_n(x,y)=2^{-n}\ee^{-a E_0(x,y)},\qquad M_n=P_e G_n .
+\end{equation}
+Both have trace one. For the column map $V$ with $x$th column $2^{-n/2}|f_x\rangle$,
+$G_n=V^*V$ and $\rho_n=VV^*$. If $\psi_i$ are orthonormal eigenvectors of $G_n$
+with positive eigenvalues $\lambda_i$, then $V\psi_i/\sqrt{\lambda_i}$ are orthonormal
+eigenvectors of $\rho_n$ with the same eigenvalues. The orthogonal complement contributes zero.
+Applying the same argument to the augmented columns gives
+$S_n=H(G_n)$ and $T_n=H(M_n)$.
+
+\subsection{Appending one letter}
+Write $\odot$ for entrywise multiplication and $K_t(z)_{ij}=\ee^{-t(z_i-z_j)^2}$.
+For $t>0$ this kernel is positive semidefinite. Expanding $\ee^{2tz_i z_j}$ shows that
+$K_t(z)$ is a sum of positive rank-one terms, the first being $ww^\top$ for $w_i=\ee^{-tz_i^2}$.
+Thus $A\odot K_t(z)$ is positive definite if $A$ is, since it dominates
+$\diag(w)A\diag(w)$ by the Schur product theorem.
+
+Let the next up-step indicator be $i\in\{0,1\}$ and let $f$ be the current count.
+For a pair of new indicators $i,j$ we have $p=f(x)-f(y)$ and $q=p+i-j$.
+The split
+\[
+ Q(p,q)=\tfrac34(p+q)^2+\tfrac14(p-q)^2
+\]
+gives the following map on an arbitrary prefix matrix $A$,
+\begin{equation}\label{eq:append}
+ \Phi_f(A)=(A\otimes C)\odot K_\beta(z),\qquad
+ C_{ij}=\tfrac12\ee^{-a(i-j)^2/4},\qquad z(x,i)=2f(x)+i .
+\end{equation}
+Its action is linear and trace preserving. It is completely positive since tensoring with $C$
+and multiplying entrywise by a positive semidefinite matrix both admit Kraus representations.
+The two eigenvalues of $C$ are $(1\pm\ee^{-a/4})/2>0$. Starting with $G_0=[1]$,
+induction in \eqref{eq:append} gives $G_n\succ0$. Pinching preserves strict positivity
+because it retains positive definite principal blocks.
+
+\subsection{Cutting a word}
+In a word of length $m+n$ let $P_m$ denote pinching by the count at time $mh$.
+Equal counts force zero initial difference for the suffix. In prefix--suffix order,
+\begin{equation}\label{eq:cut}
+ P_mG_{m+n}=M_m\otimes G_n,\qquad P_mM_{m+n}=M_m\otimes M_n.
+\end{equation}
+In the second identity, once the cut counts agree, equality at the final time is exactly
+equality of suffix counts. These identities retain the full uniform distribution.

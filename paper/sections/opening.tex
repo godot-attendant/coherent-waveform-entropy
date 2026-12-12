@@ -1,0 +1,44 @@
+\thispagestyle{firstpage}
+\pdfbookmark[0]{Entropy of coherent waveforms}{title}
+\noindent{\small\sffamily\bfseries\color{sea}QUANTUM INFORMATION\quad / \quad MATHEMATICAL PHYSICS}
+\hfill{\small\sffamily\color{muted}13 December 2026\quad / \quad v1.0.0}
+\par\vspace{10pt}
+\noindent{\fontsize{25}{28.5}\selectfont\bfseries\color{ink}
+Entropy of coherent waveforms\\with independent binary slopes\par}
+\vspace{6pt}
+\noindent\href{https://github.com/godot-attendant}{\textbf{godot-attendant}}
+\enspace{\small\color{muted}Publishing account}
+\hfill{\small\sffamily\href{\baseurl/tree/v1.0.0}{Source and data}\quad
+\repo{docs/proof-map.md}{Proof map}\quad
+\href{\baseurl/blob/v1.0.0/Wave/Asymptote.lean\#L71}{Lean theorem}}
+\par\vspace{4pt}\noindent{\color{faint}\rule{\linewidth}{.65pt}}\par
+\noindent\textbf{\color{sea}Abstract.}
+Each interval of a real coherent waveform has an independent, equiprobable slope of $+1$ or $-1$.
+At every fixed interval length $h>0$ we prove that the von Neumann entropy of the uniform ensemble
+has the form $S_n=nr-b+O(q^n)$ with $0<r,q<1$ and $b>0$. This answers an asymptotic question posed by Han.
+An orthogonal record of the final amplitude gives a second entropy. The original increments increase strictly and the recorded increments decrease strictly to the same rate. An integer Gaussian kernel
+bounds the cost of this record uniformly in the word length and gives an explicit exponential error.
+At $h=0.55$, finite matrices enclose the rate per unit time between $1.23829899$ and $1.23829943$ bits.
+Lean verifies the analytic theorem. The numerical enclosures use separate interval computations.
+
+\section{The physical question}\label{sec:problem}
+Fix $h>0$ in the dimensionless units of \cite[Ch.~8]{han}. For each word $x=(x_1,\dots,x_n)$
+in $\{-1,+1\}^n$, let $f_x$ be continuous, start at zero and have slope $x_j$ on the $j$th interval of
+duration $h$. There is no terminal constraint. Use normalized coherent kets with the real overlap
+\begin{equation}\label{eq:overlap}
+ \langle f_x\mid f_y\rangle =
+ \exp\left(-\frac12\int_0^{nh}(f_x(t)-f_y(t))^2\,\dd t\right),\qquad
+ \rho_n=2^{-n}\sum_x |f_x\rangle\langle f_x| .
+\end{equation}
+Our observable is $S_n=H(\rho_n)$, with $H(A)=-\Tr(A\log_2 A)$ in bits, using $0\log 0=0$.
+Han reports the fit $0.68106\,n-0.4747$ for $6\le n\le12$ at $h=0.55$ and asks whether
+an affine asymptote exists \cite[p.~149, observation 1 and the paragraph before \S8.2]{han}.
+Han's Lemma~8.3 already gives $S_{m+n}\ge S_m+S_n$. As $S_n\le n$, Fekete's lemma gives
+a rate, but allows an unbounded correction such as $-\log_2(n+1)$.
+
+\medskip
+\noindent\includegraphics[width=\linewidth]{figures/geometry.pdf}
+\figtext{1}{A free endpoint allows every sign word. Two paths can share the final value while differing
+earlier. Panels b and c show the scaled Gram matrices $16G_4$ and $16M_4$ at $h=0.55$,
+ordered by up-step count. Darker cells indicate larger overlaps. Recording the endpoint removes
+cross-block entries and retains every word.}

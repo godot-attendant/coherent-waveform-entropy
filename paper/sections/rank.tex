@@ -1,0 +1,59 @@
+\clearpage
+\section{How much exact memory is needed?}\label{sec:rank}
+The entropy correction has a finite limit, yet an exact matrix product description of the
+word-space states needs a growing bond. To see the distinction, use the chronological word
+basis and cut $2m$ letters into two halves. For an operator $A$ let
+\[
+ \mathcal R_m(A)_{(x,y),(u,v)}=A_{xu,yv},\qquad |x|=|y|=|u|=|v|=m .
+\]
+Juxtaposition denotes concatenation. Reshaping sends a product operator to an outer product,
+and conversely. Thus the rank of this matrix is the operator Schmidt rank at the cut.
+
+\begin{prop}[Central rank]\label{prop:rank}
+For $h>0$ and every $m\ge0$,
+\begin{equation}\label{eq:rank}
+ \operatorname{rank}\mathcal R_m(G_{2m})
+ =\operatorname{rank}\mathcal R_m(M_{2m})=2m+1 .
+\end{equation}
+\end{prop}
+\begin{proof}
+Put $d=e(x)-e(y)$ and $B_d(u,v)=2^{-m}\ee^{-aE_d(u,v)}$.
+Splitting the integral at the cut yields
+\begin{align*}
+ \mathcal R_m(G_{2m})_{(x,y),(u,v)}&=G_m(x,y) B_d(u,v),\\
+ \mathcal R_m(M_{2m})_{(x,y),(u,v)}&=G_m(x,y) B_d(u,v)\,\1_{\{e(v)-e(u)=d\}} .
+\end{align*}
+Rows at fixed $d$ are proportional. There are $2m+1$ differences from $-m$ to $m$,
+each attained by some pair of prefixes. For $M_{2m}$, choose one such row for each $d$
+and use the corresponding swapped pairs as columns. This gives a diagonal minor with
+all diagonal entries positive.
+
+For $G_{2m}$ let $d_j=p_j(u)-p_j(v)$ denote the count difference through the $j$th suffix
+letter. Expanding the quadratic cost gives
+\[
+ E_d=E_0+3d\,s+3md^2,\qquad s=\sum_{j=1}^m(d_{j-1}+d_j).
+\]
+Use the same rows. Choose a column with identical words and columns consisting of one
+all-down word and a word with a single up step, in either order.
+The resulting $s$ values are $0,\pm1,\pm3,\ldots,\pm(2m-1)$.
+Remove the positive row factors $G_m(x,y)\ee^{-3amd^2}$ and column factors $B_0(u,v)$.
+The remaining entries are $z^d$ with $z=\ee^{-3as}$.
+Multiplying each column by $z^m$ gives a Vandermonde matrix on distinct positive nodes,
+so this minor also has full rank.
+\end{proof}
+
+\lheadp{Implications for the comparison with finite memory.}
+An open-boundary matrix product operator with middle bond dimension $D$ has at most $D$
+product terms across that cut. Therefore $D\ge2m+1$ for either exact family.
+A sequential source whose sole memory crossing the cut has Hilbert dimension $k$ gives
+at most $k^2$ terms, by expanding that memory in matrix units and applying the remaining
+channel linearly. Thus $k^2\ge2m+1$ in this model. These bounds apply to the indicated
+matrices and ordering. They leave open accurate approximations and other states with
+the same spectra. The optical average and its weighted Gram matrix have different tensor
+decompositions.
+
+A complementary \repo{docs/finite-phase.md}{finite-phase construction} reproduces every
+block through a fixed horizon exactly by matching finitely many Gaussian moments.
+It gives an alternative derivation of \eqref{eq:exp} using the channel contraction in
+\cite[Proposition~III.2]{chen}. Its memory size depends on the horizon, consistently with
+\eqref{eq:rank}.

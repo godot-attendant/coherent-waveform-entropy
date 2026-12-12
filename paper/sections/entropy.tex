@@ -1,0 +1,60 @@
+\clearpage
+\section{The entropy cost of a record}\label{sec:cost}
+For the main proof take real positive definite matrices and real Kraus operators. Write
+\[
+ \Drel AB=\Tr A(\log_2 A-\log_2 B),\qquad
+ \cost_f(A)=H(P_f A)-H(A)=\Drel A{P_f A}.
+\]
+The last identity holds because $\log(P_f A)$ is block diagonal.
+In particular, $P_e$ averages conjugation by $\diag(\ee^{\ii t e(x)})$ over a uniform phase.
+Thus $D_n$ is also a relative entropy of asymmetry \cite[Theorem~3]{gour}. For equal traces,
+$\Drel AB\ge0$ with equality exactly when $A=B$. Indeed, in the two eigenbases, apply
+$x\ln(x/y)\ge x-y$ with weights given by squared basis overlaps. Equality requires identical
+eigenvalues whenever the overlap is nonzero, which identifies the matrices.
+
+\begin{lem}[Record inequalities]\label{lem:cost}
+For trace-one $A\succ0$, the cost is nonnegative, and
+\begin{equation}\label{eq:cost}
+ \cost_f(P_g A)\le\cost_f(A),\qquad
+ A\preceq \gamma P_f A\ \Longrightarrow\ \cost_f(A)\le\log_2\gamma \quad(\gamma>0).
+\end{equation}
+The cost is convex in $A$. If a trace-preserving completely positive map $\Phi$ intertwines
+the input and output pinchings, then $\cost_{\rm out}(\Phi A)\le\cost_{\rm in}(A)$,
+provided all matrices in the relative entropies remain positive definite.
+\end{lem}
+\begin{proof}
+Data processing gives the last claim and the first inequality, since pinchings commute.
+Monotonicity in the second argument gives
+$\Drel A{P_f A}\le\Drel A{A/\gamma}=\log_2\gamma$.
+For $X=\sum_i t_i A_i$ with probability weights, the mixing gain
+$H(X)-\sum_i t_i H(A_i)=\sum_i t_i\Drel{A_i}X$ cannot increase under $P_f$.
+Rearrangement proves convexity.
+\end{proof}
+
+\subsection{A finite-dimensional proof of the comparison used here}
+The underlying inequalities are classical \cite{ruskai,frenkel}.
+For clarity, we give the real-matrix argument implemented in Lean.
+Use natural logarithms temporarily. Let $a_i,b_j$ be eigenvalues of $A,B$,
+and let $W_{ji}$ be the overlap of their orthonormal eigenbases. For $0\le s\le1$ set
+\[
+ F(s)=\sum_{ij} W_{ji}^2 a_i\ln\frac{(1-s)b_j+sa_i}{b_j}.
+\]
+Thus $F(0)=0$ and $F(1)=(\ln2)\Drel AB$. Completing one square per entry in these bases gives
+\begin{equation}\label{eq:score}
+ (1-s)F'(s)+\Tr A=
+ \max_X\{2\Tr(XA)-(1-s)\Tr(X^\top B X)-s\Tr(X^\top X A)\}.
+\end{equation}
+The maximum contributes $a_i^2 W_{ji}^2/((1-s)b_j+sa_i)$ per entry.
+Increasing $B$ decreases the right side, proving the claimed order by integrating for $s<1$
+and using continuity at $1$.
+
+For $\Phi(A)=\sum_k V_k A V_k^\top$ with $\sum_k V_k^\top V_k=I$, its adjoint
+$\Psi(X)=\sum_k V_k^\top X V_k$ satisfies
+\[
+ \Psi(X^\top X)-\Psi(X)^\top\Psi(X)=
+ \sum_k (XV_k-V_k\Psi(X))^\top(XV_k-V_k\Psi(X))\succeq0.
+\]
+Apply this also to $X^\top$. Each trial $X$ for the output of \eqref{eq:score}
+gives the input trial $\Psi(X)$ with the same linear term and no larger penalties.
+Traces agree, so the output derivative is at most the input derivative for $s<1$.
+Again take the endpoint by continuity. This proves the required data processing inequality.

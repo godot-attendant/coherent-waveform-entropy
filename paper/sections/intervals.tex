@@ -1,0 +1,53 @@
+\clearpage
+\section{From a fitted line to finite intervals}\label{sec:numeric}
+Take $h=11/20$. At this step $q_h\simeq0.9999494$, so the explicit exponential guarantee
+is conservative. The measured width of the rigorous bracket \eqref{eq:inc} is much smaller.
+For a longer word length $N$, the only inputs needed to bound $r$ are four one-sided
+entropy bounds,
+\begin{equation}\label{eq:bracket}
+ r_N^-:=S_N^--S_{N-1}^+\ \le\ r\ \le\
+ T_N^+-T_{N-1}^-=:r_N^+ .
+\end{equation}
+Here superscripts $-$ and $+$ denote outward lower and upper endpoints.
+
+\medskip
+\noindent\includegraphics[width=\linewidth]{figures/rates.pdf}
+\figtext{2}{Consecutive word lengths constrain the infinite-length rate. The dotted line is the
+midpoint at $N=12$. At the rightmost point in panel b the certified bracket is less than
+$2.4\times10^{-7}$ bits per sign wide. Lines between integer lengths guide the eye.}
+
+\lheadp{A short check.}
+Lengths seven and eight already give $1.23826426<r/h<1.23832504$.
+This settles rounding to $1.2383$ at four places. The largest two lengths in the
+\repo{numeric/intervals.json}{block table} yield the following intervals in bits.
+\begin{center}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+$N$ & $S_N^-$ & $S_N^+$ & $T_N^-$ & $T_N^+$\\
+\midrule
+11 & 7.016985290055660 & 7.016985290060587 & 7.878772207431299 & 7.878772207433635\\
+12 & 7.698049737182690 & 7.698049737193171 & 8.559836893792685 & 8.559836893796995\\
+\bottomrule
+\end{tabular}
+\end{center}
+Using the displayed decimals in \eqref{eq:bracket} and dividing by $h$ before rounding gives
+\begin{align}
+ 0.681064447122102 &\le r\le 0.681064686365697 ,\label{eq:perstep}\\
+ 1.238298994767459 &\le r/h\le 1.238299429755811 .\label{eq:pertime}
+\end{align}
+By \cite[Theorem~8.4]{han}, $S_N/(Nh)\le c_*$ at every $N$, so $c_*\ge r/h$.
+This application of Han's theorem is external to Lean. The numerical estimate $1.239$ in
+\cite[Table~8.2]{han} uses an optimized nonuniform ensemble.
+
+\lheadp{Resolving the fitted intercept.}
+Theorem~\ref{thm:main} gives $b\ge12r-S_{12}$ and $c\ge T_{12}-12r$.
+To bound each from above, subtract the lower bound on the other from an upper bound on their sum.
+Appendices~\ref{sec:fourier}--\ref{sec:strip} give $b+c\le0.861792671573127$ bits, leading to
+\begin{equation}\label{eq:intercept}
+ \boxed{\quad -0.47473202<-b<-0.47472362,\qquad
+ 0.38706065<c<0.38706905 .\quad}
+\end{equation}
+The limiting slope and intercept round to $0.68106$ and $-0.4747$. Rounding both
+coefficients before evaluating the line at $n=6$ gives $3.61166$ bits, while
+$3.61175811055<S_6<3.61175811056$. The rate calculation in
+\eqref{eq:perstep}--\eqref{eq:pertime} is independent of the supplementary Fourier argument.

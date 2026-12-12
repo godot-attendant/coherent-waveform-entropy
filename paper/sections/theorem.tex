@@ -1,0 +1,56 @@
+\clearpage
+\section{An affine law with finite bounds}\label{sec:result}
+Write $e(x)=\#\{j:x_j=+1\}$. At time $nh$ the amplitude is $h(2e(x)-n)$.
+The preparer uses the classical word to supply an extra register in state $|e(x)\rangle$, with orthogonal states
+for distinct counts. Let $T_n$ denote the entropy of this new uniform ensemble.
+With $S_0=T_0=0$, define the increments and the cost of the record by
+\[
+ u_n=S_{n+1}-S_n,\qquad v_n=T_{n+1}-T_n,\qquad D_n=T_n-S_n.
+\]
+The constants below depend only on the fixed interval length. Set
+\begin{align}
+ a&=2h^3/3,\qquad \beta=3a/4=h^3/2,\qquad
+ \Theta(t)=\sum_{k\in\Z}\ee^{-tk^2},\qquad C_h=\log_2\Theta(\beta),\label{eq:constants}\\
+ L(t)&=\sqrt{\pi/t}\,\ee^{-\pi^2/(4t)},\qquad
+ \kappa=1-\ee^{-a/4},\qquad R_h=C_h-D_1,\notag\\
+ \delta_h&=\kappa L(3a)+(1-\kappa)L(\beta),\qquad q_h=1-\delta_h .\label{eq:decay}
+\end{align}
+\begin{thm}[Entropy and its endpoint record]\label{thm:main}
+For every fixed $h>0$ there are unique real numbers $r,b,c$ with
+\[
+ 0<r<1,\qquad b>0,\quad c>0,\qquad b+c\le C_h
+\]
+such that, for all $n\ge0$,
+\begin{equation}\label{eq:affine}
+ \boxed{\quad S_n=nr-b+\varepsilon_n,\qquad T_n=nr+c-\eta_n.\quad}
+\end{equation}
+Both errors are strictly positive and decrease strictly to zero. For every $n\ge1$,
+\begin{equation}\label{eq:exp}
+ 0< \varepsilon_n+\eta_n=b+c-D_n\le R_h q_h^{\,n-1},\qquad 0<q_h<1 .
+\end{equation}
+The increment bounds are nested. For $n\ge0$,
+\begin{equation}\label{eq:inc}
+ u_n<u_{n+1}<r<v_{n+1}<v_n,\qquad
+ \sum_{k=0}^{\infty}(v_k-u_k)=b+c,\qquad v_n-u_n\le\frac{C_h}{n+1}.
+\end{equation}
+Writing $w_n=v_n-u_n$, one has $0<w_{n+1}<q_h w_n$ and
+$w_n<\varepsilon_n+\eta_n<w_n/\delta_h$ for every $n\ge0$.
+In particular, $u_n,v_n\to r$ in bits per sign and $S_n/(nh)\to r/h$ in bits per unit time.
+\end{thm}
+
+\lheadp{What the second register buys.}
+It yields an upper bound that can be computed from two finite blocks.
+The endpoint has $n+1$ possible values, giving a classical entropy bound of $\log_2(n+1)$ bits.
+Here the additional entropy of an orthogonal record stays bounded by $C_h$ even though
+the number of possible endpoints grows. The proof uses this distinction twice.
+An upper matrix bound gives a finite intercept. A lower matrix bound then gives exponential convergence.
+
+\lheadp{Relation to other entropy laws.}
+Stationary separable quantum processes admit a theory of entropy rates and excess entropy
+\cite{gier}. For stationary blocks, subadditivity implies $S_2\le 2S_1$.
+The fixed origin here gives the opposite strict inequality, proved in Section~\ref{sec:affine}.
+Results on decay of conditional mutual information for finitely correlated or matrix product
+states \cite{sk,smk} use structural hypotheses that we do not impose. The natural memory here
+is an integer count with growing range. Phase diffusion of a laser beam \cite{wiseman}
+also has a different signal law. Our conclusion concerns the fixed-step uniform ensemble.
+It leaves the best step, optimal prior and unrestricted waveform constant $c_*$ open.

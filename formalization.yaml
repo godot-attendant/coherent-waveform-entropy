@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Entropy of coherent waveforms with independent binary slopes"
+  description: >-
+    Fixed-step coherent-state ensembles indexed by fair sign words.
+    Strict finite bounds, affine limits, geometric contraction, stationary
+    block entropies and exact reshaping ranks.
+  authors:
+    - "godot-attendant (publishing account, with OpenAI Codex assistance)"
+  responsible_maintainers: ["godot-attendant"]
+  license: "NOASSERTION"
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Entropy of coherent waveforms with independent binary slopes"
+    authors: ["godot-attendant"]
+    id: "https://github.com/godot-attendant/coherent-waveform-entropy/blob/v1.0.0/paper/main.pdf"
+    type: "original-proof"
+    location: "Sections 1–10, subject to the qualifications in Appendix D"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+    note: "Companion preprint and Lean proof developed together. No priority claim."
+  - title: "Physical Transport, Information and Resource Limits: An Operational Theory of Causality, Quantum Scattering and Photonic Realizability"
+    authors: ["Mingyang Han"]
+    id: "https://arxiv.org/abs/2612.15710v1"
+    type: "article"
+    location: "Chapter 8, pp. 147–149, particularly observation 1 and the question before Section 8.2"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "The independent fair-sign process at fixed step and with a free endpoint."
+
+classification:
+  arxiv: ["quant-ph", "math-ph"]
+
+status:
+  scope: >-
+    Starts at finite words and integrals of squared differences of real
+    linear segments. Proves the analytic entropy bounds for every positive
+    step, and spectral identities given the coherent-state overlap.
+    Includes strict inequalities, a conditional mutual information formula,
+    exact real ranks and a real entropy residual estimate. The decimal
+    corollaries explicitly assume external finite inequalities.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: "Wave.waveform_theorem"
+      file: "Wave/Asymptote.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.Ensemble.uniform_spectrum"
+      file: "Wave/Ensemble.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.Ensemble.recorded_spectrum"
+      file: "Wave/Record.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.affine_entropy"
+      file: "Wave/Result.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.exponential_affine"
+      file: "Wave/Exponential.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.unique_asymptote"
+      file: "Wave/Asymptote.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.entropy_per_time"
+      file: "Wave/Asymptote.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.pinch_dpi_strict"
+      file: "Wave/StrictPinch.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.step_gain"
+      file: "Wave/StepGain.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.strict_bracket"
+      file: "Wave/Sharp.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.adaptive_tail"
+      file: "Wave/Sharp.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.recordCMI_lub"
+      file: "Wave/Conditional.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.recordCMI_zero_iff"
+      file: "Wave/Sharp.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.Bond.marked_rank"
+      file: "Wave/Bond.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.Bond.unmarked_rank"
+      file: "Wave/UnmarkedRank.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.Residual.enclosure"
+      file: "Wave/Residual.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "Wave.example_window_given_gap"
+      file: "Wave/Illustration.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: "Lean 4.36.0, Mathlib, Lake, Python, FLINT, NumPy, Matplotlib and Tectonic"
+      prompting_notes: "User requested a research literature search, English paper, formal verification and public GitHub release."
+  notes: "Codex assisted with the literature search, derivation, writing, formalization, numerical checks and review."
+
+fidelity:
+  divergences: >-
+    The physical input is the real coherent-state overlap. The code does
+    not construct a Fock space. The angular representation, interpretation
+    of ranks and capacity, complex Fourier proofs, quadrature and actual
+    interval calculations are external. None of the numerical assumptions
+    are used to prove the general affine theorem.
+
+review:
+  status: "self-assessed"
+  notes: "Automated checks and AI-assisted review. No independent peer review."
+
+alignment:
+  proof_map: "docs/proof-map.md"
+  audit: "Audit.lean"

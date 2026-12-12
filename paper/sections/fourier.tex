@@ -1,0 +1,59 @@
+\clearpage
+\section{A Fourier upper bound on the sum of intercepts}\label{sec:fourier}
+Appendices~\ref{sec:fourier}--\ref{sec:strip} are supplementary paper proofs.
+They sharpen the intercept estimate at short lengths. Throughout, $H(X)=-\Tr X\log_2 X$
+also applies to positive matrices whose trace differs from one.
+Write $\avg{f}=(2\pi)^{-1}\int_0^{2\pi} f(t)\,\dd t$.
+
+Fix $n\ge1$. For suffixes $u,v$ of length $n$ form
+\begin{equation}\label{eq:symbol}
+ B_d(u,v)=2^{-n}\ee^{-aE_d(u,v)},\qquad
+ Z(t)=\sum_{d\in\Z} B_d\,\ee^{\ii dt},\qquad
+ W(u,v)=B_{e(v)-e(u)}(u,v).
+\end{equation}
+For $|d|>n$ all segment endpoints have the same sign and magnitude at least $|d|-n$,
+so $E_d\ge3n(|d|-n)^2$. The series converges absolutely and uniformly on each closed
+horizontal strip. Since $B_{-d}=B_d^\top$, $Z(t)$ is Hermitian for real $t$.
+For $W$ the terminal difference is zero. Reversing time and negating every slope
+makes the initial difference zero and preserves the sum of segment costs.
+Thus $W$ is permutation similar to $G_n$ and $H(W)=S_n$.
+
+\subsection{Strict positivity on the circle}
+Let $C_d=\ee^{\beta d^2}B_d$. The block matrix $[C_{i-j}]_{i,j=0}^{m-1}$ is positive semidefinite
+for every $m$. Regard $(i,u)$ as a path starting at count $i$. On the first segment,
+$Q(d,q)=3d^2/4+(d+2q)^2/4$. Removing $3d^2/4$ leaves a square of a difference
+of real features. Every later segment is a sum of such squares by Section~\ref{sec:gram}.
+The Gaussian kernels multiply entrywise. Define $C(t)=\sum_d C_d\ee^{\ii dt}$,
+again absolutely convergent. Testing the block matrix on the vector with blocks
+$\ee^{-\ii jt}v$ and dividing by $m$ yields the weights $(1-|d|/m)_+$.
+Letting $m\to\infty$ gives $C(t)\succeq0$ with $\avg C=G_n\succ0$.
+
+Let $k_\beta(z)=\sum_d \ee^{-\beta d^2}\ee^{\ii dz}$. Termwise convolution and Gaussian
+periodization give
+\begin{equation}\label{eq:kernel}
+ Z(z)=\avg{k_\beta(z-t)C(t)}_t,\qquad
+ k_\beta(z)=\sqrt{\pi/\beta}\sum_{\ell\in\Z}
+       \exp\!\left[-(z-2\pi\ell)^2/(4\beta)\right].
+\end{equation}
+The second identity follows by integrating the real Fourier coefficients and then continuing
+analytically. The kernel is strictly positive on the real axis, hence $Z(t)\succ0$ there.
+Also $\Tr Z(t)=\sum_d\ee^{-3an d^2}\ee^{\ii dt}$, whose mean is one.
+
+\subsection{A bound independent of the prefix}
+For $A=G_m$ write $U_j(t)=\diag(\ee^{\ii t e(x)})$ on length-$j$ words,
+$A_t=U_m^*AU_m$ and $W_t=U_n^*WU_n$. Integrating each entry gives
+\[
+ G_{m+n}=\avg{A_t\otimes Z(t)},\qquad M_{m+n}=\avg{A_t\otimes W_t}.
+\]
+The first integral selects $d=e(x)-e(y)$ for the prefix pair $x,y$.
+The second imposes $d=e(v)-e(u)$ as well.
+Joint convexity of relative entropy \cite[Corollary~5.33]{positive}, applied first to Riemann sums, yields
+\[
+ D_{m+n}\le\avg{\Drel{Z(t)}{W_t}}=H(W)-\avg{H(Z(t))}.
+\]
+The common factor $A_t$ cancels because its trace is one.
+The equality uses $\avg{U_n Z(t) U_n^*}=W$. Taking $m\to\infty$ and using
+$2H(Z/2)=H(Z)+\Tr Z$ gives the promised upper bound for every $n\ge1$,
+\begin{equation}\label{eq:fourier}
+ \boxed{\quad D_n\le b+c\le F_n:=1+S_n-2\avg{H(Z(t)/2)}.\quad}
+\end{equation}

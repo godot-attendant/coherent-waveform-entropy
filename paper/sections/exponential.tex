@@ -1,0 +1,55 @@
+\clearpage
+\section{Why the error is exponential}\label{sec:exp}
+It remains to control the whole tail $D_\infty-D_n$, where $D_\infty=b+c$.
+We work uniformly over all finite positive definite prefix matrices of trace one with integer labels.
+
+\begin{lem}[Integer Gaussian lower bound]\label{lem:lattice}
+For $t>0$ and any finite list of integer labels $f$, repetitions allowed,
+\begin{equation}\label{eq:floor}
+ K_t(f)\succeq L(t)\,[\1_{\{f(i)=f(j)\}}]_{ij}.
+\end{equation}
+\end{lem}
+\begin{proof}
+The Fourier transform of $g(x)=\ee^{-x^2/(4t)}/\sqrt{4\pi t}$ at frequency $d$
+is $\ee^{-td^2}$. Subtract $g(\pi)\1_{[-\pi,\pi]}$ from this density.
+The remainder is nonnegative. Integrating the positive semidefinite cosine kernel
+$\cos((f(i)-f(j))x)$ against it gives a positive semidefinite matrix,
+since the kernel is the sum of two rank-one matrices from cosines and sines.
+The removed term has transform $2\pi g(\pi)\1_{\{d=0\}}$ at integer frequencies.
+As $2\pi g(\pi)=L(t)$, this proves the claim.
+\end{proof}
+
+\subsection{A component with a recorded endpoint}
+Start from $A\succ0$, $\Tr A=1$, with labels $f$. Put $X=\Phi_f(A)$ and $g(x,i)=f(x)+i$.
+Split the coin of \eqref{eq:append} as $C=\kappa I/2+(1-\kappa)\1\1^\top/2$,
+where $\1$ here denotes the all-ones vector. In the diagonal term only $i=j$ survives,
+reducing the Gaussian to $K_{3a}(f)$. In the other term use \eqref{eq:floor} directly
+on $2f(x)+i$. Equality of these integer coordinates forces both $i=j$ and $f(x)=f(y)$
+by parity. Both lower bounds thus contain the same trace-one matrix $P=(P_f A)\otimes(I/2)$,
+which satisfies $P_g P=P$. Schur multiplication gives
+\begin{equation}\label{eq:reset}
+ X\succeq \kappa L(3a)P+(1-\kappa)L(\beta)P=\delta_h P.
+\end{equation}
+Testing \eqref{eq:floor} on labels $0,1$ against $(1,-1)$ gives
+$0<L(t)\le1-\ee^{-t}<1$, so $0<\delta_h<1$.
+For \emph{every} $0<d<\delta_h$ we can write $X=dP+(1-d)B$ with $\Tr B=1$ and $B\succ0$,
+since $X-dP\succeq(\delta_h-d)P\succ0$.
+
+\subsection{Induction over the suffix}
+Let $J_n(A,f)$ be the cost of recording the final count after appending $n$ letters from
+$(A,f)$, updating the label after each letter. This is convex in $A$ by linearity of the
+append maps and Lemma~\ref{lem:cost}. If $P_f A=A$, the extended matrix is $A\otimes G_n$,
+and its recorded version is $A\otimes M_n$. Hence $J_n(A,f)=D_n$ on such inputs.
+The argument for \eqref{eq:bound} works for arbitrary integer labels at the start of a
+single step, giving $J_1(A,f)\le C_h$.
+
+We claim $J_n(A,f)\le D_n+R_h(1-d)^{n-1}$ for every $n\ge1$. The base case follows
+from $D_1+R_h=C_h$. For the induction step use the preceding decomposition to get
+\[
+ J_{n+1}(A,f)=J_n(X,g)
+ \le dD_n+(1-d)\big(D_n+R_h(1-d)^{n-1}\big)\le D_{n+1}+R_h(1-d)^n.
+\]
+Let $d\uparrow\delta_h$ in this scalar bound. Only a polynomial varies, so no matrix
+logarithm at a singular input is required. Taking $A=G_m$ and $f=e$ makes the left side of the claim $D_{m+n}$.
+Letting $m\to\infty$ proves \eqref{eq:exp}. Finally $w_n=D_{n+1}-D_n\le D_\infty-D_n$.
+It remains to prove the strict inequalities and the bound in terms of $w_n$.

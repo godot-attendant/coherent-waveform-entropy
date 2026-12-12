@@ -1,0 +1,54 @@
+\clearpage
+\subsection{Why the inequalities are strict}\label{sec:strict}
+Equality in a data processing inequality can persist even for distinct inputs.
+Here a single matrix entry rules it out for the two comparisons that involve only pinching.
+
+\lheadp{A sufficient condition.}
+Let $A\succ0$, $B=P_p A$, and let $p,q$ be two label maps. Suppose $A_{xy}>0$
+and every $z$ with $q(z)=q(y)$ has $p(z)\ne p(x)$. Then
+\[
+ \cost_p(P_q A)<\cost_p(A).
+\]
+To see this, compare the variational paths of Section~\ref{sec:cost} for $(A,B)$ and
+$(P_q A,P_q B)$. The input path minus the output path is nondecreasing and starts at
+zero. At $s=0$ let $X$ maximize the output score on the right of \eqref{eq:score}.
+Pulling back gives $Y=P_q X$ and an input score at least as large.
+The missing label pair gives $(BY)_{xy}=0$.
+Adding $t$ to $Y_{xy}$ improves its input score by
+\[
+ 2tA_{xy}-t^2B_{xx}=A_{xy}^2/B_{xx}>0,\qquad t=A_{xy}/B_{xx}.
+\]
+The traces agree, so \eqref{eq:score} gives a strictly positive initial derivative
+of the path difference. It is therefore positive at $s=1$, as claimed.
+
+Apply this test with $p$ the first sign. For $G_{n+1}$ take $q$ the final count,
+$x$ with only the first sign positive and $y$ all negative.
+For $M_{n+2}$ take $q$ the count after $n+1$ letters, $x$ with only the first sign
+positive and $y$ with only the last sign positive. In the latter case both final counts are
+one, so $A_{xy}>0$ survives the endpoint record. In both cases $q(y)=0$ forces a negative
+first sign. The identities of Section~\ref{sec:affine} now give $u_n<v_n$ and $v_{n+1}<v_n$.
+
+\subsection{A finite test for the remaining error}
+For $0<d<\delta_h$, the remainder $B$ following \eqref{eq:reset} is itself the output of a
+channel acting on $A$. Indeed \eqref{eq:reset} holds for arbitrary positive semidefinite
+$A$ by the same Schur products. Evaluate both maps on the all-ones matrix and subtract
+$d$ times the recorded map. Dividing by $1-d$ gives a positive semidefinite kernel $R$.
+For arbitrary input $A$ the residual entries are $A_{xy}R_{(x,i),(y,j)}$. Factoring $R$
+as a Gram matrix gives a Kraus representation, and the two diagonal entries of $R$ at fixed $x$
+sum to one. This channel commutes with recording the first sign.
+
+With $A=G_{n+1}$, convexity and data processing give
+$1-u_{n+1}\le d(1-v_n)+(1-d)(1-u_n)$. Let $d\uparrow\delta_h$. Writing
+$\tau_n=b+c-D_n$ and $w_n=v_n-u_n$ gives
+\begin{equation}\label{eq:gain}
+ u_{n+1}-u_n\ge\delta_h w_n>0,\qquad 0<w_{n+1}<q_h w_n .
+\end{equation}
+Thus $u_n<r<v_n$, so each error in \eqref{eq:affine} decreases strictly to zero.
+Since $\tau_{n+1}=\tau_n-w_n$, summing the first inequality to infinity yields
+\begin{equation}\label{eq:adaptive}
+ w_n<\tau_n\le\frac{r-u_n}{\delta_h}<\frac{w_n}{\delta_h},
+ \qquad 0<\tau_{n+1}<q_h \tau_n.
+\end{equation}
+Consequently two consecutive lengths bound the full remaining error even when $r$ is
+unknown. This also proves \eqref{eq:exp} directly from $\tau_1\le R_h$.
+\hfill\qedsymbol

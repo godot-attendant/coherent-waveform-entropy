@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the version of the preprint and formalization you used."
+title: "Entropy of coherent waveforms with independent binary slopes"
+type: software
+authors:
+  - name: "godot-attendant"
+    website: "https://github.com/godot-attendant"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/godot-attendant/coherent-waveform-entropy"
+url: "https://github.com/godot-attendant/coherent-waveform-entropy/releases/tag/v1.0.0"
+abstract: >-
+  A preprint, Lean proofs and numerical checks for an ensemble of real
+  coherent waveforms with independent fair binary slopes. At every fixed
+  positive interval length the entropy has a unique affine asymptote
+  with strictly negative intercept and explicit exponential error.
+  The publishing account is godot-attendant. The research, code and
+  writing were assisted by OpenAI Codex.
+keywords:
+  - "quantum information"
+  - "coherent states"
+  - "entropy rate"
+  - "Gram matrices"
+  - "Lean 4"
+  - "formal verification"

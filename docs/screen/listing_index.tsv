@@ -1,0 +1,598 @@
+arxiv_id	categories	abstract_available	keyword_hit	title
+1902.10511	math.CO	1	0	A Tenth Hilbert Problem-like Result: The Decidability of MLS with Unordered Cartesian Product
+2011.09823	quant-ph	1	0	Quantum complexity of minimum cut
+2105.10850	cond-mat.stat-mech	1	0	Physical catalysts restore Rényi second laws
+2310.13457	math-ph	1	0	On mathematics and knowledge
+2311.12103	cond-mat.str-el	1	0	A tensor network view of multilayer multiconfiguration time-dependent Hartree methods
+2311.13899	math.CO	1	0	On the inverse theorem for Gowers norms in abelian groups of bounded torsion
+2312.07516	quant-ph	1	0	Learning finitely correlated states: stability of the spectral reconstruction
+2312.15358	math-ph,math.CO	1	0	Seat number configuration of the box-ball system, and its relation to the 10-elimination and invariant measures
+2406.01704	quant-ph	1	0	Distributed Quantum Computing in Silicon
+2406.07884	quant-ph	1	0	Reinforcement Learning to Disentangle Multiqubit Quantum States from Partial Observations
+2407.11669	gr-qc	1	1	A Formalism of Nano-Hertz Gravitational Waves and Galaxy Cross-correlation to Explore Cosmic Evolution of Supermassive Black Holes
+2408.07118	quant-ph,math-ph	1	0	Efficient Multiparty Entanglement Distribution in Dynamic Quantum Networks
+2408.14820	math.CO	1	0	The period of $x^h + x + 1$ over GF(2)
+2409.18167	quant-ph	1	1	Optimal Quantum Purity Amplification: A Top-Down Approach to Error Suppression via Symmetry and Reversibility
+2411.00537	math-ph	1	0	Graded supermanifolds and homogeneity
+2501.00096	cond-mat.str-el	1	0	Evidence for a $\mathbb{Z}_{2}$ Dirac spin liquid in the generalized Shastry-Sutherland model
+2501.16872	quant-ph	1	0	Space-Time-Modulated Josephson Metasurfaces for Frequency-Selective Coupling of Superconducting Qubits
+2503.13351	cond-mat.str-el	1	0	Enhanced anomalous Hall effect in the topological Kagome metal Cs(V$_{1-x}$Mn$_x$)$_3$Sb$_5$
+2503.18727	math.CO	1	0	Colors of the Pseudotree
+2506.18667	hep-ph	1	0	One-Loop Correction to the Higgs Mass
+2507.16198	hep-ph	1	0	Three-loop induced neutrino mass model in non-invertible symmetries
+2507.20947	quant-ph,cond-mat.stat-mech	1	0	Entanglement negativity in free fermions: twisted characteristic polynomial, universal bounds, and area laws
+2507.23085	quant-ph,cond-mat.stat-mech	1	0	Proximity-measurement induced random spatial heterogeneity in quantum fluids
+2507.23635	math.CO	1	0	Which maximal subgroups are perfect codes?
+2509.08487	quant-ph	1	0	Holevo classicalisation and context integration: Global versus protocolwise integration
+2509.10038	gr-qc	1	0	The Doppler boosted LISA response to gravitational waves
+2510.03237	hep-th	1	0	Geometrically expanding the BPS vortex of a non-canonical multi-field theory
+2510.04954	quant-ph,math-ph	1	0	Rapid Mixing of Quantum Gibbs Samplers for Weakly-Interacting Quantum Systems
+2510.09128	math.CO	1	1	A CSP approach to Graph Sandwich Problems
+2510.10501	quant-ph,hep-ph	1	0	QuInt-Net: Learning Functions with Sharp Features Using Quantum Neural Networks
+2510.13206	math-ph	1	0	Large deviation principles for the Gross-Pitaevskii Gibbs measure at low temperature
+2510.17789	gr-qc,hep-ph	1	0	Gravitational radiation from compact binaries in ghostful and ghost-free fourth-order gravity
+2511.00418	math-ph	1	0	Structure-Preserving Physics-Informed Neural Network for the Korteweg--de Vries (KdV) Equation
+2511.07510	hep-th,gr-qc	1	0	Gravitational Entropy And The Second Law of Thermodynamics for Causal Observers
+2511.10969	math-ph,hep-th,gr-qc	1	0	The Semiclassical limit of $SU(3)$ Gauge Field Coherent States: Peakedness and Overlap Functions
+2511.16446	cond-mat.str-el	1	0	Formation and Evolution of the Spin-Charge-Entangled Screening Cloud in the Majorana-Kondo System
+2512.00388	cond-mat.str-el	1	0	Altermagnetic Boosting of Chiral Phonon Excitation
+2512.16815	gr-qc,hep-ph	1	0	Quasi-pole inflation in metric-affine gravity
+2512.18835	math.CO	1	0	Induced minors and subpolynomial treewidth
+2512.22056	quant-ph	1	0	Enhanced Distributed Variational Quantum Eigensolver for Large-Scale MaxCut Problem
+2512.22163	quant-ph	1	0	A quantum advection-diffusion solver using the quantum singular value transform
+2512.24585	cond-mat.str-el	1	0	Origins of spontaneous magnetic fields in Sr$_2$RuO$_4$
+2601.05288	hep-ph	1	0	Are X17 Couplings Inferred from Lepton $g-2$ Consistent with Accelerator Constraints and ATOMKI's 2026 Lifetime Measurement?
+2601.11714	quant-ph	1	0	Experimental observation of dynamical blockade between transmon qubits via ZZ interaction engineering
+2601.13928	cond-mat.str-el	1	1	Alternative $ν+ν$-picture of bosonic fractional Chern insulators at high filling factors in multiple flat-band systems
+2601.19894	cond-mat.stat-mech	1	0	Anomalous transport in non-integrable classical field theories
+2602.04395	cond-mat.quant-gas	1	0	Mechanisms of localization in a finite harmonically confined optical superlattice
+2602.10076	cond-mat.str-el	1	0	Orbital piezomagnetic polarizability of pure insulating altermagnets in two dimensions
+2603.12950	hep-ph	1	0	MAXI J1820+070: A rapidly rotating black hole with a mildly truncated disk and warm corona layers in the soft state
+2603.13721	hep-ph	1	0	Investigating the $Ω_c$ spectroscopy in two-body $Ω_b$ decays
+2603.16009	gr-qc	1	0	A minimal fractional deformation of Newtonian gravity: a unified description of cosmology and weak-field tests
+2603.20699	math.CO	1	0	Double Toeplitz codes and their average weight enumerators
+2603.24880	math.CO	1	0	The Four Color Theorem with Linearly Many Reducible Configurations and Near-Linear Time Coloring
+2603.25191	math.CO	1	0	Further results on \([k]\)-Roman domination on cylindrical grids \(C_m \Box P_n\)
+2603.25630	gr-qc	1	0	Impact of the gravitomagnetic charge on the repetitive Penrose process
+2603.28668	hep-ph	1	0	Hadron spectra and thermodynamics for all quark flavors from a universal Hagedorn temperature
+2604.01555	quant-ph	1	0	Scalable Ground-State Certification of Quantum Spin Systems via Structured Noncommutative Polynomial Optimization
+2604.05653	math-ph	1	0	A two-parametric family of symmetric planar motions of $2k$ bodies
+2604.08179	gr-qc	1	0	Astrophysical Interpretations of the Graviton Mass Anomaly in GW231123
+2604.08274	math-ph	1	0	Kohn--Nirenberg quantization of the affine group and related examples
+2604.10243	quant-ph	1	0	Quantum Protocols for Time Synchronisation and Distribution: A Critical Assessment
+2604.16176	hep-ph	1	0	Complementarity Between Neutrino Neutral and Charged Current Events in the Search for New Physics
+2604.17766	gr-qc	1	0	Clock Noise Cancellation in Heterodyne Links between Optical Cavities for Space-Borne Gravitational-Wave Telescopes
+2604.18968	quant-ph,cond-mat.str-el	1	0	Quantum Decoherence of the Surface Code: A Generalized Caldeira-Leggett Approach
+2604.21553	cond-mat.stat-mech	1	0	Dean-Kawasaki fluctuating hydrodynamics for backscattering hard rods
+2604.24410	hep-th,hep-ph	1	0	Chiral Magnetic effect as the anomaly in the transverse axial vector Ward Identity
+2604.27328	quant-ph	1	0	Semiclassical Ehrenfest paths in open quantum systems
+2604.27765	math.CO	1	0	Extension of Excess Demand Ascending Auction to Multi-Demand Bidder Model by Discrete Convex Analysis Approach
+2605.00502	hep-ph	1	0	Multiplicative matching of neutral current deep-inelastic scattering processes at next-to-leading order in PYTHIA 8
+2605.01426	gr-qc	1	0	A note on methods for computing the critical curve of Kerr-like black holes
+2605.01887	math-ph,math.CO	1	0	Properties of tensorial free cumulants
+2605.03104	quant-ph,hep-th	1	0	Beyond Perfect Agreement: Smeared Synchrony and the Geometry of Bell Correlations
+2605.03865	hep-th,cond-mat.str-el	1	0	Plasmons in Strongly Correlated Ersatz Fermi Liquids
+2605.11670	cond-mat.quant-gas	1	0	Barnett effect in rotating spinor dipolar quantum droplets
+2605.12589	hep-ph	1	0	Tunneling and tidal stripping in multifield ultralight dark matter halos
+2605.13983	hep-ph	1	0	Rapid and robust simulation-based inference for kilonovae
+2605.16036	hep-ph	1	0	The Monte Carlo Ecosystem in High-Energy Physics: A Primer
+2605.16904	math-ph,cond-mat.stat-mech	1	0	Positive-rate PCA and IPS with stationary Bernoulli measures are rapidly forgetful
+2605.19348	hep-th	1	0	Transition of vortex dipole dynamics in holographic superfluids
+2605.21887	gr-qc	1	0	Quantitative Black Hole Imaging Laboratory with the Black Hole Vision App: I. Schwarzschild Spacetime
+2605.24046	gr-qc	1	0	Geodesics and Thermodynamics of a Schwarzschild Black Hole with Hernquist Dark Matter
+2606.05288	quant-ph,cond-mat.stat-mech,cond-mat.str-el	1	0	Emergent Self-Similar Quantum Revivals in Spiral Drives
+2606.05978	hep-th,gr-qc	1	0	Lecture notes: Introduction to the Off-shell Double Copy Program
+2606.11000	quant-ph	1	0	Analog Quantum Asynchronous Event-Based Graph Neural Network
+2606.13810	quant-ph,cond-mat.stat-mech,hep-th	1	0	Universal Crossovers of Stabilizer Entropy Beyond Criticality
+2606.25650	quant-ph	1	0	Spin-Momentum Impedance and Filtering at a Spin-Coupled Absorbing Boundary
+2606.25988	math.CO	1	0	Conflict-Free Coloring Planar Graphs with 4 Colors
+2606.28208	math-ph,hep-th,gr-qc	1	0	Non-primary square roots in massive gravity
+2606.29470	cond-mat.str-el	1	0	Orbital-Selective Diagonal-Gap Test of Pairing in La$_3$Ni$_2$O$_7$
+2606.30466	hep-th	1	0	Holography and Kinematic Space for Gravitational Sub-regions in AdS
+2606.30503	cond-mat.stat-mech	1	0	A Field-Theoretic Framework for Work Statistics and Universal Scaling in Non-equilibrium Phase Transitions
+2607.00172	quant-ph	1	0	Superconducting Spiral Inductors for RF Reflectometry: Operation at Elevated Temperatures and Magnetic Fields
+2607.03345	gr-qc	1	0	Strong-lensing effects in high-redshift massive black-hole binary population inference
+2607.03409	quant-ph	1	0	Emergent Quantum Synchronization Without Parity Symmetry Breaking
+2607.05130	cond-mat.stat-mech	1	0	Critical behavior of the driven Curie-Weiss model
+2607.06005	hep-ph	1	0	Anisotropic electron scattering and Migdal effect in semiconductor detectors
+2607.06787	cond-mat.stat-mech	1	0	Microscopic Dynamical Entropy: Quantifying Hamiltonian Irreversibility in Large and Small Systems
+2607.06814	cond-mat.stat-mech	1	0	Statistical and Stochastic Thermodynamics in Classical Hamiltonian Systems without a Large Heat Bath
+2607.07458	math.CO	1	0	Analytic Spread via Linear Matroids
+2607.07806	hep-th,gr-qc	1	0	Singularity resolution and unitarity in two-dimensional dilaton black holes with negative central charge
+2607.08760	quant-ph,math-ph	1	0	Hockey stick $f$-divergences
+2607.09270	math.CO	1	1	Hamiltonicity of Cartesian products of trees with odd paths
+2607.09940	math-ph,gr-qc	1	0	Entropy and Non-Collapse in Lorentzian Geometry
+2607.10227	quant-ph	1	0	Code-space recovery for sample-based quantum diagonalization beyond native symmetry constraints
+2607.19452	cond-mat.stat-mech	1	0	Markov state models revisited: Principles and algorithms for unbiased observables
+2607.20605	quant-ph,math-ph,cond-mat.stat-mech,cond-mat.str-el,hep-ph	1	0	Perturbatively Stable Self-Correcting Classical Memory from Gauge Averaging
+2607.22442	hep-th	1	1	TransPlanckian Censorship on Dark Dimension Inflation
+2607.22675	quant-ph	1	0	A QUBO-Based Optimization Framework for ATM Cash Replenishment Scheduling
+2607.25629	math.CO	1	0	On the Realizability of Edge-Girth Sequences
+2607.27666	gr-qc	1	0	Volume Stability for Hyperbolic Manifolds and Applications to General Relativity
+2607.29501	quant-ph	1	0	Delayed Formation of Landau Polaritons in Phase-Resolved THz Spectroscopy
+2608.04486	quant-ph	1	0	Symmetry purity from two Casimir moments: partial dynamical symmetry in the interacting boson model, from exact spectra to a quantum processor
+2608.08609	hep-ph	1	0	Phenomenology of different cross-section models at DUNE
+2608.11021	quant-ph,cond-mat.stat-mech,cond-mat.str-el	1	0	Universal scaling of spatially extended zero modes in inhomogeneous SSH chains
+2608.12191	hep-th	1	1	K3 atoms of the cubic fourfold and the BPS structure of the Painlevé I determinant line
+2608.13146	cond-mat.str-el	1	0	Accelerating a Strong-Coupling Non-Equilibrium Steady-State Impurity Solver using (Quantics) Tensor Trains
+2608.18818	math.CO	1	1	An Arithmetic-Geometric Dichotomy for Lonely runners in function fields
+2608.22523	gr-qc	1	0	Killing tensors of Weyl's class
+2608.23692	hep-th	1	0	Exact mutual information for free massless fermions in any dimension
+2608.25281	math-ph	1	0	Schrödinger Bridges over Kinetic Swarming Models
+2608.27308	hep-th	1	0	Wess-Zumino gauge for analytic prepotentials of off-shell $\mathcal{N}=2$ supergravity: bosonic sector
+2608.29132	hep-ph	1	0	Higgs boson pair production in SMEFT: shape and truncation studies
+2608.29766	quant-ph	1	0	Localized orbitals and tunnel couplings from general confinement potentials in gate-defined quantum-dot arrays
+2608.29991	cond-mat.stat-mech	1	0	Asymmetry-controlled resonant transport in a Brownian flashing ratchet
+2608.31109	hep-ph	1	0	Chiral Couplings of a Light Leptophilic $Z^\prime$ with $L_μ- L_τ$ Flavor Structure in Four-Muon Searches at the LHC
+2609.01486	math.CO	1	0	Induced Embeddings of Graphs into Abelian Cayley Graphs
+2609.10671	gr-qc,hep-ph	1	0	Ultralight Axial Dark Matter
+2609.14423	math-ph,hep-th	1	1	Caterpillar Degenerations of Spectral Curves and Double Gelfand-Zeitlin Geometry
+2609.15730	hep-th,gr-qc	1	0	Schwarzschild black hole perturbations and the Newman-Unti gauge
+2609.17063	quant-ph,math-ph,cond-mat.str-el	1	0	Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy
+2609.18528	hep-th,gr-qc	1	0	Near-horizon Schwinger stability of T-duality-inspired extremal black holes
+2609.19326	math.CO	1	0	Posets of Hyper $(b,t)$-ary Partitions are Distributive Lattices
+2609.21567	quant-ph	1	0	Weighted Quantum Signal Processing: Low-Depth Polynomial Approximation with Applications to Kolmogorov-Arnold Networks
+2609.24022	hep-th,hep-ph	1	0	Three-Body Holonomy as a Toy-Model Mechanism for Family Triplication and Mass Hierarchy in (1+1) Dimensions
+2609.24529	cond-mat.stat-mech	1	0	Phase diagram morphology shapes droplet propulsion in chemical gradients
+2609.26298	gr-qc	1	0	KPolaris: GPU-accelerated Polarized Radiative Transfer in General Relativity
+2609.26317	gr-qc	1	0	Dense Dump Codec: Error-Controlled, Random-Access Compression of GRMHD Time Series for Slow-Light Radiative Transfer
+2610.00482	hep-th	1	0	Twisted BPS decoupling limits and AdS/CFT
+2610.00918	quant-ph	1	0	Long-Lived Telecom-Band Transitions of Rare-Earth Atoms in Rare-Gas Solids
+2610.01945	math-ph	1	0	A Noncommutative Grauert Theorem and Fourier-Mukai Duality for Generalized Complex Tori
+2610.02280	hep-ph	1	0	Intrinsic electromagnetic properties
+2610.09783	cond-mat.str-el	1	0	Electronic Properties of Ladder-Type Phenylenes Studied by Thermally-Assisted-Occupation Density Functional Theory
+2610.09879	cond-mat.stat-mech	1	0	A repeating sequence of simple rules creates a universal computer
+2610.10670	hep-ph	1	0	On the leptonic decays of the $τ$
+2610.11091	hep-ph	1	0	Systematic Uncertainties in Ultralight Boson Constraints from Superradiance
+2610.13867	hep-th,gr-qc,hep-ph	1	0	The Redshift-Space Galaxy Power Spectrum at Two-Loop Order
+2610.24127	hep-th,gr-qc	1	0	Gravitational Cheshire effect from Yang-Mills instantons
+2610.25878	quant-ph,math-ph	1	0	Non-planar contact structures with Calabi-Yau Fillings and topological quantum computation
+2610.29525	math.CO	1	0	On inverse semigroups and their power semigroups
+2610.29737	math.CO	1	0	Coloring Monodromy and Spanning Quadrangulations of Higher-Dimensional Even Triangulations
+2610.29827	gr-qc	1	0	Kinematic and Dynamic Parameters of Anisotropic Models with Inflaton, Without A Priori Relation Between the Scale Factors and with A Posteriori Isotropization
+2610.31460	math.CO	1	0	Deep holes of Reed-Solomon and projective Reed--Solomon codes
+2610.31794	math-ph	1	0	Quasideterminants and differential realizations of W-algebras
+2610.33407	math.CO	1	0	A quasi-polynomial $χ$-bound for $P_6$-free graphs
+2610.36796	gr-qc	1	1	Novel topological subclasses of a magnetic black hole in causal nonlinear electrodynamics
+2611.02528	quant-ph	1	0	Dynamical-mean-field cluster-correlation expansion of NV$^-$ spin-echo decoherence in a realistic substitutional-nitrogen bath
+2611.03187	math-ph,cond-mat.stat-mech	1	0	Density and Current Fluctuations for Run-and-Tumble Particles With and Without Interactions
+2611.04713	gr-qc	1	0	A Unified AI Framework for Rapid and Accurate Waveform Generation of Compact Binary Coalescences
+2611.05378	math-ph,hep-th	1	0	Boundary $c\leq1$ Liouville CFT from the Bootstrap
+2611.08471	hep-th,gr-qc	1	0	Dressed Newton-Cartan geometries and G-thermal states in 3D
+2611.12993	quant-ph,math-ph	1	0	Second-level termination of the PPT entanglement-cost hierarchy for two qutrits
+2611.13479	math.CO	1	1	Log-Concavity in Narayana Transforms and Stack-Sorting Fibers
+2611.13608	math.CO	1	1	Spectral supersaturation for triangles without a common vertex
+2611.13871	math-ph,gr-qc,cond-mat.quant-gas	1	0	Inverse Scattering & Isospectrality in (Analog) Cosmology
+2611.14173	quant-ph	1	0	Quantum Advantage in Assisted Work Distillation from Complementary Correlations
+2611.16912	quant-ph,cond-mat.stat-mech	1	0	Symmetry-Controlled Criticality and Zeno Localization in a Monitored Quasiperiodic Superconductor
+2611.18779	cond-mat.quant-gas	1	0	Magnon binding in a quantum Hall ferromagnet with a periodic electric field
+2611.19908	math.CO	1	1	The maximum length of a Hamiltonian path in the grid graph $P_m \times P_n$
+2611.20871	cond-mat.quant-gas	1	0	Vortex solitons in spin-orbit-coupled atomic-molecular condensates
+2611.23171	cond-mat.quant-gas	1	0	Richtmyer-Meshkov instability induced by a Gaussian-kicked rotor-like potential in a three-component Bose-Einstein condensate
+2611.24396	hep-th	1	0	The Entropic $c$-Theorem from Modular Theory: Connes--Radon--Nikodym Cocycles, Null Energy and the Central Charge at Fixed Points in $d=2$
+2611.24452	math.CO	1	0	An Explicit Uniform Connectivity Bound for Generalized Markoff Graphs
+2611.25050	math.CO	1	0	The Erdős--Ginzburg--Ziv constant of $\mathbb Z_n^3$
+2611.27626	quant-ph	1	0	Criterion and Construction Framework for Impure Quantum $(r,δ)$-LRCs from Optimal $(r,δ)$-LRCs
+2611.29447	gr-qc	1	0	Regge calculus for $f(R)$ gravity with torsion
+2611.31963	math.CO	1	0	Blow-up size for the noncommutative rank of linear symbolic matrices with low-rank coefficients
+2611.33100	hep-th,hep-ph	1	0	CANON: Agent-Assisted Construction of Canonical Differential Equations for Feynman Integrals
+2611.33699	quant-ph	1	0	Dimensional crossover to a slow disordered spin bath below the mean spin spacing
+2611.34030	hep-ph	1	0	Towards Quark-Gluon Correlations in Pion from the Dyson-Schwinger Equations
+2611.34367	cond-mat.stat-mech	1	0	Unfreezing topology using out-of-equilibrium replica exchanges
+2611.35095	hep-ph	1	0	Supercooled Quality Axions
+2611.35732	quant-ph	1	0	The first and second linear programming bounds for quantum codes and their spectral improvement
+2611.38356	math.CO	1	0	On the parity of kth roots of permutations
+2611.38928	gr-qc	1	0	Calibrated post-TOV parameter selection for joint inference of the symmetry-energy slope and gravity
+2611.41715	math.CO	1	0	Bounds for Sidon-Ramsey and van der Waerden numbers
+2611.41837	quant-ph,cond-mat.str-el	1	0	exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs
+2612.00720	math.CO	1	0	Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth
+2612.02250	quant-ph	1	0	Scaling Laws for Neural Quantum Error Decoding
+2612.02416	quant-ph	1	0	Thermodynamic limits of a quasi-polynomial quantum algorithm for integral and module lattices
+2612.03494	quant-ph	1	0	Practical semi-device-independent quantum random number generation robust to information leakage
+2612.05679	quant-ph,cond-mat.quant-gas	1	0	Neural Quantum States for Strongly Correlated Systems
+2612.06071	quant-ph	1	0	Disentanglers.jl --- Algorithms, Applications, and Profiling at Scale
+2612.06468	quant-ph,math-ph	1	0	Approaching Tsirelson's Bound on Ising Half-Chains Near Criticality
+2612.09828	hep-th,gr-qc	1	0	Quasilocal restricted phase space thermodynamics for a radially moving observer
+2612.09962	math-ph	1	1	Two ordered formulas for higher antibrackets
+2612.10148	math.CO	1	0	A sequence over an integer alphabet of size $8$ with all nonzero shifted Hankel determinants
+2612.10265	quant-ph	1	0	Unraveling the structure of topological entanglement entropy through irreducible correlations
+2612.10407	math-ph	1	0	On the structure and asymptotic geometry of gravitational instantons, I
+2612.11453	math.CO	1	0	A Schubert Sandwich: $\#\mathrm P$-Hardness and Conditional Completeness
+2612.11478	cond-mat.quant-gas	1	0	The heavy Fermi polaron III: Ramsey interferometry
+2612.11902	hep-th	1	1	A polynomial method for solving the Bethe Ansatz equations
+2612.11963	hep-th,hep-ph	1	0	Berry Geometry and Infrared Dynamics of QCD
+2612.12347	quant-ph,math-ph,math.CO	1	1	Uniform Average Mixing on Paths: Computer-Assisted Certificates and Classification up to 63 Vertices
+2612.12406	quant-ph	1	0	Communication over Classical-Quantum Channels under Mean and Variance Cost Constraints
+2612.12965	quant-ph	1	0	KPZ scaling of the dynamic structure factor of a non-integrable one-dimensional Bose gas
+2612.14290	math.CO	1	1	Vertex-distinguishing edge and total colorings of graphs
+2612.14637	hep-th	1	0	Particle creation in self-similar charged Vaidya spacetime
+2612.14708	hep-th	1	0	Analytical study on uncharged non-conformal relativistic fluid in an external electromagnetic field
+2612.14776	math-ph,cond-mat.stat-mech	1	0	Supersymmetric transfer operators, functional saddle points and sparse random matrices
+2612.15084	quant-ph	1	0	Dynamics of photon-added cat states
+2612.15099	math.CO	1	0	On dynamic colorings of planar graphs
+2612.15117	math.CO	1	0	Cut-and-merge constructions for graphs with small local antimagic (total) chromatic number I: Even graphs
+2612.15186	math.CO	1	0	Regular Bonnet-Myers sharp graphs are self-centered
+2612.15253	quant-ph	1	0	Simulating Quantum Dynamics with GPU-Accelerated Pauli Propagation Beyond Trotter
+2612.15550	quant-ph	1	0	From Caldeira-Leggett to Multiplicative Noise: State-Dependent Coupling Channels for Heavy-Tailed Financial Returns
+2612.15577	math.CO	1	0	Classification of Five-Dimensional Reflexive Polytopes Arising from Single Weight Systems
+2612.15579	quant-ph	1	0	ATOMTRICK: Equivariant Force Fields via O(2)-Linear Projections
+2612.15581	math.CO	1	1	Preservations of log-convexity on linear transformations
+2612.15582	math.CO	1	1	The Gordon game of a group of order at most $22$: a complete table, two corrections, and the parity of the prolonger
+2612.15583	math.CO	1	0	A sharp bound for quasi-orthogonal bases of six-dimensional lattices
+2612.15584	hep-ph	1	0	Two-loop corrections to the bound-electron $g$ factor
+2612.15585	hep-th,gr-qc,hep-ph	1	0	Scalar Fields in Baryogenesis: A Role-Based Survey
+2612.15590	hep-th,hep-ph	1	0	Ballistic-to-diffusive crossover and attractor dynamics in relativistic Fokker-Planck kinetic theory: a numerical study
+2612.15591	cond-mat.str-el	1	0	When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry
+2612.15594	quant-ph	1	0	QUBO Formulations of Optimized Finite State Machine Sequences
+2612.15600	math-ph,cond-mat.stat-mech,hep-th,hep-ph	1	0	Functional Dimensional Regularization at Two Loops
+2612.15612	cond-mat.stat-mech	1	0	Time-Dependent Bipolar Scaling of the Layered Sleipner CO$_2$ Plume
+2612.15617	math.CO	1	1	Removing the condition $3\nmid m$ from bivariate APN families
+2612.15619	quant-ph	1	0	A Theoretical Framework for Dye-Functionalized Photosynthetic Reaction Centers
+2612.15621	math.CO	1	1	A proof of Wilf's conjecture and its equality case for (almost) every numerical semigroup
+2612.15622	math.CO	1	0	Engel Graphs of finite-dimensional Lie Algebras
+2612.15624	math.CO	1	0	Binary words avoiding the fourth Zimin pattern: the exact threshold $f(4,2)=18615$
+2612.15626	math-ph	1	0	Continuum limit for strained and relaxed twisted bilayer graphene
+2612.15627	hep-th,gr-qc	1	0	Secular growth beyond de Sitter inflation
+2612.15634	hep-ph	1	0	Which DVCS Observables Constrain Compton Form Factors?
+2612.15635	cond-mat.str-el	1	0	Isospin-polarized Josephson junctions in bilayer graphene
+2612.15638	quant-ph,hep-th,gr-qc	1	0	How Black Holes Hide Information: Geometrized Eigenstate Thermalization
+2612.15639	hep-th	1	0	Operator product expansion in perturbative CFTs from EFT matching
+2612.15642	hep-ph	1	0	Phase-space relic density for a secluded dark sector with no large mass hierarchy
+2612.15643	hep-ph	1	0	Trigger Thresholds and Soft Objects
+2612.15644	cond-mat.str-el	1	0	Hexagonal Ground States of Spin-1/2 XXZ Pyrochlore Antiferromagnets: Implications for Cerium-based Dipolar-Octupolar Pyrochlores
+2612.15645	cond-mat.str-el	1	0	Chiral Spin Textures on a Triangular Lattice: Application to Valley-Polarized Wigner Crystals
+2612.15646	math.CO	1	0	The q,t-symmetry of Macdonald polynomials via a bijection on fillings
+2612.15647	hep-ph	1	0	The Cooling Curve is All You Need: An Effective Framework for Weakly Dissipative Self-Interacting Dark Matter and Dissipation-Accelerated Core Collapse
+2612.15648	hep-ph	1	0	The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation
+2612.15653	hep-ph	1	0	Multi-messenger probes of heavy dark matter in intermediate-mass black hole spikes
+2612.15655	math-ph,hep-th,hep-ph	1	1	The Cost of Small Numbers: Naturalness, Arithmetic, and Tame Geometry
+2612.15656	hep-ph	1	0	New forecasts for ultra-light superradiant clouds from atomic interferometers, LISA and 3G gravitational wave detectors
+2612.15657	hep-th	1	0	Flux quantization of multiple M5 branes
+2612.15658	hep-ph	1	0	Swallowed by the Sun: Neutrino Signals from Dark Matter Absorption
+2612.15659	hep-th	1	0	Stretched horizons near extremal black holes
+2612.15661	hep-ph	1	0	Exploring KATRIN neutrino mass data with Bayesian probabilistic modeling
+2612.15662	hep-th	1	0	2D Yang-Mills, topological string theory and the AdS/CFT correspondence
+2612.15663	hep-th,gr-qc,hep-ph	1	0	The MOND research program: A white paper on status and prospects
+2612.15666	hep-th,gr-qc	1	0	No-gos for Kerr-Schild Solutions in Massive Gravity and Bigravity
+2612.15668	quant-ph,cond-mat.stat-mech	1	0	Scarring beyond periodic orbits in quasiperiodically driven many-body systems
+2612.15669	hep-ph	1	0	Gamma-Ray Line Constraints on Vector Dark Matter with Fermi-LAT, H.E.S.S., and CTAO
+2612.15673	cond-mat.str-el	1	0	A semiclassical and geometric picture for the orbital susceptibility of interacting electrons from many-body theory
+2612.15674	gr-qc	1	0	Emulating Disk Ejecta from Black Hole - Neutron Star Mergers
+2612.15679	quant-ph	1	0	Speed limits for coherent quantum learning
+2612.15680	quant-ph,hep-th	1	1	Collapse of Genuine Multi-Entropy in Gaussian States
+2612.15681	gr-qc	1	0	The ESPRESSO Redshift Drift Experiment. II. High-Fidelity Template of QSO J212540.96-171951.32's Lyman-α forest
+2612.15682	quant-ph,cond-mat.quant-gas	1	0	Programmable non-Hermitian relaxation in unitary circuits
+2612.15684	cond-mat.stat-mech,hep-th	1	1	Renormalisation Group Flow in Long Range Ising Model with Disorder
+2612.15685	math-ph,hep-th,gr-qc	1	0	Prompt response in Schwarzschild II: full small frequency regime
+2612.15693	math.CO	1	1	An Outrageous Bijective Proof of the q,t-Symmetry Property of Macdonald Polynomials
+2612.15694	cond-mat.str-el	1	0	Charged Glass Mechanism of Strange Metallicity in High-Temperature Superconductors
+2612.15705	hep-th	1	0	A toric kinematic space and a two-sided Crofton formula
+2612.15708	hep-ph	1	0	Semi-visible Emerging Jets from Natural Quirks
+2612.15710	math-ph	1	1	Physical Transport, Information and Resource Limits: An Operational Theory of Causality, Quantum Scattering and Photonic Realizability
+2612.15713	quant-ph,hep-th	1	0	Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer
+2612.15716	math.CO	1	0	The permanent in the squarefree Nullsack and Knapsack polynomials
+2612.15720	math.CO	1	0	A short note on the pseudofiniteness of regular graphs
+2612.15724	math.CO	1	0	A shortcut to the Hajnal--Szemerédi theorem
+2612.15730	hep-th,hep-ph	1	0	Multi-detector event shapes from CFT correlators
+2612.15737	math.CO	1	0	Parameter Coalescence in Basic Hypergeometric Identities and $q$-Digamma Series
+2612.15745	math.CO	1	0	Shortest-Border Factorizations of Sturmian Words
+2612.15748	quant-ph	1	0	Quantum Channel Simulation With Unreliable Resources
+2612.15749	cond-mat.str-el	1	0	Pairing from dynamical screening in a single-flavor metal with Berry curvature
+2612.15756	math.CO	1	1	An Alon-Boppana bound and degree bounds for the non-backtracking Laplacian
+2612.15760	hep-ph	1	0	Galactic Center constraints disfavor resonant annihilation as the origin of the 20 GeV halo excess
+2612.15761	hep-th,gr-qc	1	0	Conformal Casimir energy and the tunneling exponent of a closed universe
+2612.15764	math.CO	1	1	A Proof of the Kelly-Qi Conjecture on the Range of Borda's Rule
+2612.15777	hep-th,hep-ph	1	0	Chiral Symmetry Restoration in the Quark--Meson Model under Uniform Acceleration: From the Chiral Limit to the Physical Crossover
+2612.15782	math.CO	1	0	Planar support recognition is $\mathrm{NP}$-complete for linear $3$-uniform hypergraphs
+2612.15784	hep-th,gr-qc	1	0	Superradiant instability of a Lorentz-violating scalar overtone on the rotating BTZ black hole
+2612.15792	math.CO	1	0	Minimum distance of weighted Reed-Muller codes on grids and codes on degenerate tori
+2612.15793	math.CO	1	0	A lone king against a king and knights on large finite chessboards
+2612.15796	cond-mat.stat-mech	1	0	Diffusive Hydrodynamics in Noisy Quantum Systems from Strong-to-Weak Spontaneous Symmetry Breaking: Approach from Microscopic Path Integral
+2612.15807	quant-ph	1	0	Performant Generative AI with Quantum Priors
+2612.15809	math-ph	1	0	Computing freezing potentials from prescribed ergodic measures
+2612.15826	math.CO	1	0	Hughes-Kleinfeld-Type MRD Codes in any Characteristic
+2612.15827	hep-th,hep-ph	1	0	Spatial quantum kinetic equations for pair production by static electric potential steps
+2612.15830	math.CO	1	1	The real roots of the Rudin-Shapiro weight polynomials: proof of a conjecture of Doche and Mendès France
+2612.15833	hep-th,gr-qc	1	0	Inflation and the Scalar Amplitude in Asymptotically Safe Gravity
+2612.15834	hep-ph	1	0	Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes
+2612.15835	math.CO	1	1	A Central Limit Theorem for the Number of Steps in the Robinson-Schensted Algorithm
+2612.15839	cond-mat.stat-mech	1	0	Free-lunch probabilities under linear and minimum-work protocols in an optical trap
+2612.15843	gr-qc	1	0	On critical collapse in the $(2+1)$-dimensional Einstein-scalar field system
+2612.15851	math.CO	1	0	The Homotopy Type and Integral Homology of 3-Cut Complexes of Möbius Ladder Graphs
+2612.15860	quant-ph	1	0	POQitA: A Scalable Parallel Branch-and-Bound for SWAP-Optimal Qubit Mapping
+2612.15862	hep-th,gr-qc	1	0	Supersymmetric Edges and Their de Sitter Reflections
+2612.15863	math-ph,cond-mat.str-el	1	0	Slow umklapp and emergent continuous translation symmetry in low-density states of interacting fermions
+2612.15870	hep-th	1	0	Color Singlets at Finite $N$: The Shape of Phase Space and Hidden Fermions
+2612.15877	math.CO	1	0	Uniformly well-separated nested spherical designs
+2612.15885	gr-qc	1	0	A Correction to Gravitational Radiation from Cosmic String Cusps: Mover Geometries and the Coincident-Ribbon Regime
+2612.15887	math.CO	1	0	Diamond reductions for 3-colourability of claw-free graphs
+2612.15889	quant-ph	1	0	Quantum simulation of the $\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays
+2612.15891	quant-ph,gr-qc	1	0	Quantum Brownian motion of geometry
+2612.15901	quant-ph	1	0	Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control
+2612.15906	quant-ph	1	0	Phantom-Vertex QAOA
+2612.15911	math-ph	1	0	Absence of Phase Transitions in the Repulsive Blume--Emery--Griffiths Model on the Square and Honeycomb Lattices
+2612.15918	nlin.SI	1	0	Why the truncated higher-order short-pulse equation works: dispersion dominates the $O(\varepsilon^2)$ correction
+2612.15920	cond-mat.stat-mech	1	0	Two-commodity kinetic exchange: suppressed condensation, heavy tails
+2612.15921	quant-ph	1	1	The single-particle coherence witness in networks: exact classical bound and product-branch hierarchy
+2612.15922	quant-ph	1	0	Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps
+2612.15923	hep-ph	1	0	A Farewell to Beams
+2612.15924	math-ph	1	0	Low-Temperature Gibbs States on the $DF$ Line of the Blume--Emery--Griffiths Model
+2612.15925	hep-ph	1	0	Higher-twist corrections to the longitudinal structure function at high-inelasticity limit $y=1$ ($x=Q^2/s$)
+2612.15933	quant-ph	1	0	QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams
+2612.15935	hep-th	1	0	Testing Dynamical Dark Energy with the PRIYA-eBOSS Lyman-$α$ Forest Likelihood
+2612.15940	quant-ph	1	0	Quantum computation of $NN$ scattering in 1+1D à la RESOs
+2612.15944	hep-th	1	0	The Tail Wags the Graviton: Breakup, Exchange, and Einstein Amplitudes in Matrix Theory
+2612.15945	math-ph	1	0	Convergence of Particle Systems to the Porous Medium Equation in the Full Moderate Interaction Regime
+2612.15947	quant-ph	1	0	Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions
+2612.15948	quant-ph	1	0	Ultrafast wireless charging and high ergotropy in Maxwell fish-eye quantum batteries
+2612.15954	hep-ph	1	0	$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation
+2612.15959	quant-ph	1	0	Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement
+2612.15960	cond-mat.stat-mech	1	0	Critical Dynamics of Long-Range O(N) Models with Reversible Mode Coupling
+2612.15961	hep-th,gr-qc	1	0	High-overtone Dirac quasinormal modes probe Kasner transitions and complex singularities
+2612.15969	quant-ph	1	0	Reservoir-Dependent Gibbs Thermalization and Liouvillian Spectral Analysis of a Two-Atom System
+2612.15970	cond-mat.quant-gas,nlin.SI	1	0	When can the evolution of a finite-temperature Lieb-Liniger gas be approximated by Euler hydrodynamics?
+2612.15972	math.CO	1	0	Inequalities and asymptotics for locally colored rooted forests and forest-type Fano generalized Bott manifolds
+2612.15973	math.CO	1	0	An Improved Lower Bound for Hajnal's Triangle-Free Game
+2612.15984	math.CO	1	1	Proof of the girth conjecture for $D(k,q)$ in characteristic 2
+2612.16001	hep-ph	1	0	IRIS: A Dark Matter Model from LZ Data via Agentic Amplitude Search
+2612.16002	quant-ph	1	0	Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals
+2612.16013	quant-ph	1	0	Complementarity relations and nonlocal advantages of Kirkwood-Dirac nonclassicality in high-dimensional systems
+2612.16017	hep-th,hep-ph	1	0	Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem
+2612.16020	hep-ph	1	0	Drell-Yan production at high transverse momentum in $p$-$A$ at Next-to-Leading Twist
+2612.16029	cond-mat.stat-mech	1	0	Overdamped information swimmer: A Brownian dimer
+2612.16031	math-ph	1	0	Fock-lattice cellular automata and the friendship paradox in chemical reaction networks
+2612.16036	hep-th	1	0	Strings in AdS$_3$ beyond the tensionless point
+2612.16039	math.CO	1	1	23-1-4 avoiding permutations and the powered Catalan numbers
+2612.16042	quant-ph,hep-th	1	1	A magic-based black hole decoder
+2612.16047	quant-ph	1	0	Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization
+2612.16049	quant-ph	1	0	Practical Streaming Decoding of Surface Codes on a Single CPU
+2612.16050	math.CO	1	1	Algebraic and combinatorial proofs of Berkovich and Uncu's conjecture on Capparelli partition inequalities
+2612.16059	math.CO	1	1	A step toward Large and Small Quasi-kernel Conjectures
+2612.16066	math-ph	1	0	The Geometric Essence of Inertial Motion
+2612.16078	hep-th,hep-ph	1	0	QCD on Rotating Lattice with Wilson-Dirac Fermions
+2612.16093	gr-qc	1	0	Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal
+2612.16099	math.CO	1	0	The Minimum Size and Classification of Local Identifying Codes in the Binary Eight-Cube
+2612.16105	math-ph	1	0	Predicting the aerodynamic damping error of staggered fluid-structure coupling in turbomachinery aeroelasticity
+2612.16108	cond-mat.str-el,cond-mat.quant-gas	1	0	Localized states in degenerate single- and many-body subspaces via constrained $\ell_1$ minimization
+2612.16111	math.CO	1	1	Primitive-Product Circular Permutations over Finite Fields: The Shifts Minus One and Plus One in Sun's Conjecture
+2612.16116	math-ph	1	0	Helmholtz resonators: degeneration, regularity and expansions
+2612.16119	quant-ph	1	0	Signatures of vortex dynamics in Bi$_2$Sr$_2$CaCu$_2$O$_{8+x}$ revealed by multimodal quantum sensing
+2612.16146	cond-mat.stat-mech	1	0	Topological Non-Ergodic H-Bridge and Lock-In/Lock-Out Transitions Based on Boltzmann's Kinetic Framework: Nonvolatile Glass in Configuration Space
+2612.16172	gr-qc	1	0	Extending Pretrained Gravitational-Wave Inference to Higher-Dimensional Parameter Spaces
+2612.16183	gr-qc,hep-ph	1	0	Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum
+2612.16200	quant-ph	1	0	Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations
+2612.16204	gr-qc	1	0	\textbf{A \textit{b}-Mass Function in Melrose's \textit{b}-Geometry: Gauge-Adapted Horizons, Trapped Surfaces, and a Variational Mass Bound}
+2612.16220	quant-ph	1	0	Measurement-order dependence of spin-1/2 dephasing under Brownian noise in a single noise realization
+2612.16221	cond-mat.stat-mech	1	0	Local thermodynamics and population-inversion boundaries in a nonequilibrium quantum dot
+2612.16222	quant-ph,gr-qc	1	0	Weighing an Atom's Rest Energy with Its Own Clock
+2612.16228	hep-ph	1	0	Probabilities for cut local pomeron
+2612.16230	quant-ph	1	0	A simple route to Heisenberg-limited sensing beyond weak static signals
+2612.16234	gr-qc	1	0	Fully Analytic 2PN Metric and Equations of Motion for Point-Mass $N$-Body Systems in Harmonic Coordinates
+2612.16241	cond-mat.stat-mech	1	0	Emergent Ising criticality in chirality-reversing active spinner lattices
+2612.16258	quant-ph	1	0	A superlinear quantum query lower bound for four-cycle detection
+2612.16262	hep-th	1	0	The Neutral and Charged Superspin-3 Multiplets in the $\mathcal{N}=2$ Grassmannian-like Coset Model
+2612.16266	cond-mat.stat-mech	1	0	Earthquake magnitude clustering revealed by information gain
+2612.16270	cond-mat.str-el	1	0	Parity mixing and enhancement of superconductivity by magnetic monopole order
+2612.16272	quant-ph	1	0	Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions
+2612.16280	hep-ph	1	0	A perspective on the rainbow-ladder truncation's scale
+2612.16288	math.CO	1	0	Cut-and-merge constructions for graphs with small local antimagic (total) chromatic number II: Graphs with pendant vertices
+2612.16293	hep-th	1	0	Boson stars in a vector--Kalb--Ramond hybrid model and quadrupole gravitational waveforms from extreme-mass-ratio orbits
+2612.16299	cond-mat.str-el	1	0	Proposal of a Topological Space-Time Crystal in the Honeycomb Lattice Fermion System Driven by Surface Acoustic Waves
+2612.16300	math.CO	1	0	Spreads of degrees in maximal $d$-degenerate graphs
+2612.16307	math-ph,hep-th	1	0	Itzykson-Zuber correlators: Ward identities and non-symmetric functions
+2612.16311	quant-ph	1	0	Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information
+2612.16333	hep-ph	1	0	Vector and Scalar Two-point Functions at Three Loops in Chiral Perturbation Theory
+2612.16336	hep-ph	1	0	What would a measurement of the weak mixing angle with reactor antineutrino-electron scattering at shallow depth require?
+2612.16341	quant-ph,math-ph,hep-th,cond-mat.str-el	1	0	Structure theorem and angle bound for transversal gates of quantum codes
+2612.16351	hep-th,gr-qc	1	0	Lorentzian quantum cosmology with backreaction of matter
+2612.16360	math-ph	1	0	Equilibria and Synchronization of Quantum Oscillator Networks
+2612.16365	hep-th	1	0	The Seven-Loop Six-Gluon NMHV Amplitude in Planar ${\cal N}=4$ Super-Yang-Mills Theory
+2612.16367	gr-qc	1	0	Black hole surrounded by a galactic halo with an inner edge
+2612.16373	quant-ph	1	0	Freezing unified $(α,β)$-relative entropy of imaginarity with real quantum channels
+2612.16374	quant-ph	1	0	Kinetics of many-body subradiance in atom chains with strong hopping
+2612.16383	hep-th,gr-qc	1	0	Absorption of impulsive gravitational fronts by matter and by black holes
+2612.16388	math.CO	1	0	The Albertson-Turán problem and degree-monotone paths
+2612.16390	hep-th,gr-qc	1	0	Gravitational-Wave Signatures of Cosmic Strings Falling into Black Holes
+2612.16391	quant-ph	1	0	Risk-Adaptive Higher-Order Correction for Finite-Shot Zero-Noise Extrapolation
+2612.16404	hep-ph	1	0	A binding-corrected template for new-physics searches in $μe$ and $νe$ scattering at MUonE and DUNE
+2612.16409	quant-ph	1	0	System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks
+2612.16420	math.CO	1	0	Arithmetic Spectra of Connected Graphs with Local Incidence Constraints
+2612.16426	hep-th	1	0	Zeros of Higher-Derivative Pion Amplitudes: Hidden in Plane Site
+2612.16427	math.CO	1	1	Complementary spectral extremals for weighted joins
+2612.16429	math-ph	1	0	Geometrical Matter
+2612.16440	quant-ph	1	0	In situ cultivation in high-rate processor codes via quotients
+2612.16442	math.CO	1	1	Optimal spanning universal hypergraphs for bounded density
+2612.16447	quant-ph,cond-mat.stat-mech,hep-th,cond-mat.str-el,cond-mat.quant-gas	1	1	When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions
+2612.16448	math.CO	1	0	Extremal Trees for Degree-Eccentricity Indices
+2612.16469	quant-ph	1	1	Quantum sharp Young inequality
+2612.16470	math-ph	1	0	On the instability of rotating jets and the stability of rotating drops for incompressible fluids with surface tension
+2612.16471	math-ph	1	0	A fast algorithm for inverse scattering
+2612.16497	quant-ph	1	0	Extensive robust magic cost of controlled-Clifford gates
+2612.16504	math.CO	1	0	Universal Schur positivity characterizes hooks
+2612.16516	cond-mat.quant-gas	1	0	Bose polarons in one-dimensional lattice systems: spectral functions and entanglement spectra
+2612.16530	hep-th,hep-ph	1	0	Axial-vector quark form factor in four-loop QCD
+2612.16533	quant-ph	1	0	Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness
+2612.16534	cond-mat.stat-mech,cond-mat.quant-gas	1	0	The Tasaki-Crooks fluctuation theorem for the heavy Fermi polaron
+2612.16536	quant-ph,gr-qc	1	0	Polarimetry as a tool for probing of gravity
+2612.16537	hep-th,gr-qc	1	0	Restoring Lorentz symmetry in foliated asymptotically safe quantum gravity
+2612.16538	quant-ph	1	0	Banana codes: High-Rate Planar Quantum Error Correction
+2612.16539	cond-mat.stat-mech	1	0	Ising theory of topological transitions in planar dimer-loop models
+2612.16542	quant-ph	1	0	What can a reservoir compute? Revealing computational structure from quantum dynamics
+2612.16545	hep-th,gr-qc	1	0	Modular quantization, Floquet CFT and gravity in (A)dS
+2612.16547	quant-ph,cond-mat.str-el	1	0	A few digital gates exponentially improve analog quantum computation
+2612.16548	quant-ph,hep-th,gr-qc	1	0	Fundamental Limits and Calibration-Free Spacetime Geometry of Gravitating Quantum Clocks
+2612.16554	hep-ph	1	0	Dark Photon Searches and Dark Matter Constraints across Laboratory and Astrophysical Scales
+2612.16559	quant-ph	1	0	Small Language Models for Verified OpenQASM State Preparation
+2612.16561	quant-ph	1	0	A quantum phase transition invisible to center projection in a \texorpdfstring{$D_4$}{D4} chain
+2612.16571	hep-ph	1	0	Towards Foundation Models for HEP: Learning Universal Top-Quark Event Representations
+2612.16575	hep-ph	1	0	Simultaneous PDF and Fragmentation Function Grids at NNLO in QCD
+2612.16577	math-ph,hep-th,nlin.SI	1	0	Elliptic Cartier-Foata-Capelli Integrability and the Fay Identity
+2612.16583	math.CO	1	1	Hamiltonicity of 2-tough chordal graphs
+2612.16589	cond-mat.str-el	1	0	Josephson Solitonic Insulator in Tl$_2$Ba$_2$CuO$_{6+δ}$
+2612.16590	hep-th,gr-qc,hep-ph	1	0	More on the vacuum transition and gravitational memory effects of the C-metric
+2612.16594	hep-th,hep-ph	1	0	Electroweak Renormalization to Two Loops
+2612.16600	quant-ph	1	0	Spectrally pure frequency-comb photon pairs through superlattice engineering
+2612.16602	gr-qc	1	0	Universal Master Equations for Schwarzschild Perturbations in Parity-Violating Curvature EFTs
+2612.16611	gr-qc	1	0	Off by a mile? Identifying lensed gravitational waves from binary black holes in supermassive black hole disks by redshift mismatch
+2612.16612	hep-ph	1	0	Radiative processes at NLOPS accuracy in $e^+e^-$ collisions at flavour factories
+2612.16614	hep-th,hep-ph	1	0	A resolution to the puzzle of field-theory string loops
+2612.16619	quant-ph	1	0	Beyond prepare-and-measure: Echo-mediated estimation of observable moments with fewer shots and suppressed noise-induced bias
+2612.16620	quant-ph	1	0	Andreev Spectroscopy via Higher Levels of a Superconducting Gatemon Qubit
+2612.16621	quant-ph	1	0	A continuous atomic-beam optical lattice clock with no dead time
+2612.16623	math-ph	1	0	A Geometric Approach to Eulerian Vortex Dynamics: From Aristotelian Material Identity to Vortex-Filament Actions
+2612.16625	quant-ph	1	0	Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting
+2612.16632	cond-mat.stat-mech	1	0	Approximate symmetries in complex networks
+2612.16640	math.CO	1	0	Algebraic and Dynamical Characterization of Bohr Kernel and its Applications
+2612.16648	quant-ph,cond-mat.quant-gas	1	0	Fine Structures in Bragg Scattering
+2612.16653	math.CO	1	0	On the degree of the class-counting polynomial of a graph
+2612.16655	quant-ph,cond-mat.stat-mech	1	0	Local Stability Does Not Guarantee Quantum Accuracy: Gaussian Caustics in Multidimensional and Interacting Systems
+2612.16659	hep-th	1	0	Emergent Axion Response in Topological Insulators at Finite Temperature and Chemical Potential
+2612.16663	math-ph	1	0	Gross--Pitaevskii dynamics for almost-bosonic anyons
+2612.16664	math.CO	1	0	Removable matchings in cubic graphs
+2612.16668	quant-ph	1	0	Learning Target-Equivalent Noise Channels with Applications in Hamiltonian Simulation
+2612.16672	quant-ph	1	0	Group-theoretical Hamiltonian framework for Q-factor scaling and classification of bound states in the continuum
+2612.16682	math.CO	1	1	Blue-Red Hackenbush is PSPACE-complete
+2612.16693	math-ph	1	0	On minima of conducting Riesz drops in higher dimensions
+2612.16697	math.CO	1	1	Improved Constructions for Ramsey Multiplicities
+2612.16702	quant-ph	1	0	Decoupling physical and key dimensions in quantum key distribution
+2612.16703	quant-ph	1	0	Quantum Memory beyond Classical Bounds for Long-Context Language Models
+2612.16704	math-ph	1	0	Distribution of eigenvalues of an even-order differential operator with rapidly oscillating coefficients on the half-line
+2612.16708	hep-ph	1	0	Gravitational manoeuvre of dark matter: A universal modification of the Galactic velocity distribution
+2612.16711	quant-ph,math-ph	1	0	$Δ_T$ noise reveals sign change in non-local correlations when shot noise does not
+2612.16714	quant-ph	1	0	Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering
+2612.16717	quant-ph	1	0	Nonlocal hybrid Rabi gate via photonic connections
+2612.16719	quant-ph	1	0	Polarization-mediated correlations and threshold sensitivity to truncation in nanolasers
+2612.16727	math.CO	1	0	Sharp Asymptotics for the Arithmetic Complexity of Erdős Matrices
+2612.16730	cond-mat.stat-mech	1	0	Diffusion in systems with quenched random rates: exponential-like tails and log-normal fluctuations
+2612.16732	hep-th,gr-qc	1	0	Static tidal Love numbers of Bronnikov-Ellis wormholes
+2612.16733	quant-ph	1	0	qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles
+2612.16750	quant-ph	1	0	Deterministic generation of quantum light by single free electrons
+2612.16762	hep-th,gr-qc	1	0	A Nonthermal Frequency Scale for Gravitational-Wave Reflection by Kerr Black Holes
+2612.16770	math.CO	1	0	A square-root bound on the minimum out-degree deficit in prescribed-order subdigraphs
+2612.16784	quant-ph	1	0	Efficient classical training of bosonic Born machines beyond binary outputs
+2612.16788	math.CO	1	0	Twisted intersection cohomology of arrangement Schubert varieties
+2612.16797	hep-ph	1	0	Quark-gluon fraction inference under generator variation
+2612.16811	quant-ph	1	0	High-rate quantum access network with discrete modulation
+2612.16812	cond-mat.str-el	1	1	Evidence for an Intrinsic Full Superconducting Gap with Finite In-Gap Spectral Weight in Kagome CsV$_3$Sb$_5$
+2612.16818	quant-ph	1	0	Optimality of CSS codes with transversal non-Clifford gates under full logical action
+2612.16840	quant-ph	1	0	Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery
+2612.16842	quant-ph	1	0	EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles
+2612.16844	math-ph	1	0	Extremal time-frequency representations for Lieb's uncertainty principle
+2612.16845	hep-th	1	0	Chiral higher-spin holography in flat space: representations beyond the singleton
+2612.16848	math-ph,cond-mat.str-el	1	0	The geometry of Kohn-Sham convergence: An exact Hubbard triangle case study
+2612.16850	hep-ph	1	0	Probing Blazar-Boosted Dark Matter with Paleodetectors
+2612.16853	quant-ph,hep-ph	1	0	Space-time dependent correlations in electron-positron pair creation
+2612.16860	quant-ph	1	0	A 1.1 km Baseline Quantum-Enhanced Optical Stellar Interferometer with Nanoradian Angular Resolution
+2612.16861	hep-th	1	0	Giant graviton expansions with Wilson lines: the Schur index and the Neumann half-index
+2612.16862	quant-ph,cond-mat.stat-mech,cond-mat.str-el	1	0	Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem
+2612.16867	math-ph,hep-th	1	0	$p$-adic pentagon identity and state integrals on ideal triangulations
+2612.16869	hep-ph	1	0	Fully-heavy hexaquarks as three-quarkonium states
+2612.16870	gr-qc	1	0	Joint multi-messenger inference of double white dwarfs with LISA
+2612.16872	math-ph	1	0	Ground states of the Kohn-Sham energy with prescribed occupation numbers
+2612.16880	math.CO	1	1	Universal Families of Curves and Shortest Path Embeddings on Surfaces
+2612.16882	gr-qc	1	0	Inflation in inverse $f(Q)$ gravity
+2612.16883	hep-th	1	0	A Laplacian bootstrap for the soft anomalous dimension
+2612.16884	hep-ph	1	0	A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee
+2612.16887	math.CO	1	0	A Short Combinatorial Proof of the Eventown Theorem
+2612.16889	quant-ph	1	0	Tensor network study of confining flux tubes and effective strings in (2+1)D compact U(1) gauge theory
+2612.16895	hep-ph	1	0	Four-body semileptonic $B$ decays and the extraction of $|V_{ub}|$ in the perturbative QCD approach
+2612.16909	math.CO	1	1	Cohen-Lenstra statistics for determinantal 2-hypertrees
+2612.16911	cond-mat.stat-mech	1	0	Conformational Free Energies from Within-State Fluctuations
+2612.16926	math.CO	1	0	The minimum number of edges in 3-digraphs with Property O
+2612.16927	quant-ph	1	0	Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers
+2612.16933	hep-th	1	0	All-Multiplicity Single-Minus Compton Amplitudes for Spinning Matter
+2612.16934	quant-ph,cond-mat.quant-gas	1	0	Quantum metrology with time-reversed interactions in Rydberg atom arrays
+2612.16935	gr-qc	1	0	Causal structure rigidity of conformally stationary spacetimes with spacelike conformal boundary
+2612.16937	cond-mat.stat-mech	1	0	Dynamical Reciprocity Links Mechanical and Motility Responses in Ideal Active Baths
+2612.16940	gr-qc	1	0	Fractional Fourier Dechirp Filtering for Gravitational-Wave Transients
+2612.16941	quant-ph	1	0	Hamiltonian Updates for Quantum Finance: Symmetric Option Bounds and Portfolio Selection
+2612.16944	quant-ph	1	0	Steady-state Phases in Driven-Dissipative Spin Ensembles
+2612.16949	math.CO	1	0	Tangent spaces of smooth Schubert varieties
+2612.16951	quant-ph	1	0	Single-copy deterministic entanglement concentration and routing in star quantum networks
+2612.16967	math-ph	1	0	Do Circulant Graphs Exhibit Quantum Unique Ergodicity?
+2612.16971	quant-ph	1	0	Quantum Reinforcement Learning for Time-Efficient Critical Metrology
+2612.16985	math.CO	1	0	Computing Tree-Interval-Membership Width
+2612.16986	math.CO	1	1	Counterexamples to a conjecture of Bouchet on the diameter of even delta-matroids
+2612.16988	hep-th,hep-ph	1	1	AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics
+2612.16996	math.CO	1	0	The $k$-cut complexes of circular and Möbius ladders
+2612.17001	quant-ph,math-ph	1	0	Threshold Amplitudes and Twilight Times for Half-line Tunnelling
+2612.17003	cond-mat.str-el	1	0	Memory optimisation and certified self-consistent solvers for desktop plane-wave DFT+$U$ supercell calculations of Zn-substituted $\mathrm{Eu}_{1.85}\mathrm{Ce}_{0.15}\mathrm{CuO}_4$
+2612.17014	quant-ph	1	0	Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction
+2612.17015	gr-qc,hep-ph	1	0	A Spherical Mössbauer Scheme for Proper Acceleration and Gravitational Wave
+2612.17025	math.CO	1	0	Spectral radius and connected regular factors of graphs
+2612.17034	hep-th	1	0	Unflowing spectral flow in AdS$_3$
+2612.17055	math.CO	1	1	Algebraic connectivity of complementary graphs at fixed order
+2612.17056	math.CO	1	0	Structure, Complexity, and Sharp Boundaries of Meta-Automatic and Meta-Regular Sequences
+2612.17059	math.CO	1	0	A Tilted Entropy Lemma for Union-Closed Families
+2612.17060	quant-ph	1	1	Exact Quadratic Functional Boosting for IQP Circuit Born Machines
+2612.17063	hep-th	1	0	Null octagon as hole gas
+2612.17064	quant-ph,math-ph,cond-mat.stat-mech	1	0	Robust thermal topological order in sound quantum codes
+2612.17068	hep-th	1	0	Holography for AdS gravity with conformal boundary conditions
+2612.17069	hep-th	1	0	QCD Leading Singularities from On-Shell Diagrams and Grassmannian Integrals
+2612.17074	quant-ph	1	0	All the linear entropies of three quantum systems
+2612.17078	cond-mat.str-el	1	0	Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions
+2612.17079	hep-th,hep-ph	1	0	New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth
+2612.17085	math.CO	1	1	The Erdős Matching Conjecture for families with no three pairwise disjoint edges: the cases r = 4, 5 and 6
+2612.17086	math.CO	1	0	A class of metathin hypergroups that cannot be realized as association schemes
+2612.17090	math.CO	1	0	Cluster realization of $q$-Painlevé symmetries revisited
+2612.17092	hep-ph	1	0	Two-loop QCD helicity amplitudes for jet radiation in top-quark decay
+2612.17097	hep-ph	1	0	Dark Matter Relic Abundance from a Late First-Order Phase Transition
+2612.17107	quant-ph	1	0	An alternative approach to nonlocality: The one-sided Bell polytope
+2612.17118	math.CO	1	0	Strong convergence of the degree regular block model by the polynomial method
+2612.17131	quant-ph	1	0	A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times
+2612.17136	quant-ph	1	0	Does quantum wave-particle duality relation warrant nonclassicality?
+2612.17140	quant-ph,math-ph	1	0	Gabor transform on the two-sphere: covariant positive quantization and optimal windows
+2612.17141	quant-ph	1	0	Multipath Interference of Every Finite Order with Commuting Arm Controls
+2612.17145	quant-ph	1	0	Security evaluation framework for integrated photonic components in quantum key distribution
+2612.17146	hep-th,gr-qc	1	0	Universality of the Unruh state
+2612.17148	hep-th,gr-qc	1	0	Asymptotic structure of Galilean AdS$_3$ gravity
+2612.17149	hep-ph	1	0	Electroweak corrections in the SMEFT to $e^+e^-\toγγ$ at future colliders
+2612.17153	math.CO	1	0	Gap Sets for the Spectra of Regular Graphs and Expanders
+2612.17173	cond-mat.stat-mech,cond-mat.str-el	1	0	Quantum-Battery Readout of Spatial and Dynamical Critical Exponents
+2612.17178	quant-ph	1	0	Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation
+2612.17186	hep-ph	1	0	Di-hadron pair invariant-mass distributions in $e^+e^-$ annihilation at NNLO in QCD
+2612.17196	quant-ph	1	0	Exact Activation Boundaries and Robust Certification of Genuine Multipartite Steering
+2612.17200	math.CO	1	1	Weighted Treewidth on Minor-Free Graphs: Combinatorics and Approximation
+2612.17204	gr-qc	1	0	Resummed Gravitational Compton Scattering off Schwarzschild Black Holes
+2612.17208	quant-ph	1	0	The Power of Depth in QAOA
+2612.17209	hep-th	1	0	Quantum oscillon lifespan from particle pair production
+2612.17210	quant-ph	1	0	A General Framework for Decoding Equivalences
+2612.17212	math.CO	1	1	On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices
+2612.17214	math-ph,math.CO	1	0	q-Mullineux involution from quantum monodromy
+2612.17217	math-ph	1	0	Height-periodic gradient Gibbs measures for random homomorphisms on Cayley trees
+2612.17237	hep-th	1	0	All loop NMHV final-entry cluster adjacent from the $\bar{Q}$ equation
+2612.17243	quant-ph	1	0	Parallel embedding for efficient magic in high-rate qLDPC codes
+2612.17245	math.CO	1	0	Reconfiguration of acyclic sets in tournaments
+2612.17254	hep-th	1	0	Probe brane localization in AdS/CFT
+2612.17255	quant-ph	1	0	Masking of quantum channels in arbitrary dimension
+2612.17257	quant-ph	1	0	Parallel escape of cultivated magic states into quantum LDPC codes
+2612.17264	hep-th,gr-qc,cond-mat.str-el	1	0	Relaxing axial charge in two dimensions: $(-1)$-form symmetry and holography
+2612.17265	hep-th,hep-ph	1	0	The Tropical Subtraction Scheme
+2612.17269	gr-qc	1	0	Three tests for physically admissible nonlinear electromagnetic sources to the Einstein equations
+2612.17273	quant-ph,hep-ph	1	0	Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking
+2612.17280	gr-qc	1	0	Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty
+2612.17281	hep-ph	1	0	Delayed soliton formation in fuzzy dark matter
+2612.17283	quant-ph	1	0	Coherent-core simulation of out-of-time-order correlators
+2612.17286	quant-ph,cond-mat.str-el	1	0	Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets
+2612.17290	quant-ph	1	0	Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation
+2612.17291	math.CO	1	0	Two-Element Extension Dichotomy for Conway-Guy Tails and a Machine-Checked Classification for n = 11
+2612.17292	math.CO	1	1	Sparse halves above one third
+2612.17294	quant-ph,math-ph,cond-mat.stat-mech	1	0	Provably stable quantum thermal phases of matter
+2612.17296	quant-ph	1	0	High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise
+2612.17298	hep-ph	1	0	Shifting small-$x$ Wilson lines to target rapidity
+2612.17302	hep-ph	1	0	Novel constraints on dark-matter decays using COMAP line intensity mapping
+2612.17305	quant-ph	1	0	Universal local decoders for confined quantum LDPC codes
+2612.17308	gr-qc	1	0	Tachyonic Criticality and Exact Stability Thresholds of Einasto Dark Matter Black Holes
+2612.17309	quant-ph	1	0	Coherent-core simulation for quantum dynamics
+2612.17310	hep-ph	1	0	Dimension-Seven Two-Quark Contributions to Inclusive Nonleptonic \(b\)-Hadron Decays
+2612.17313	quant-ph	1	0	Three-dimensional coherent transport of neutral-atom qubit arrays
+2612.17315	quant-ph,math-ph	1	1	Optimal Verification of Graph States with Minimal Measurement Settings
+2612.17318	hep-th,gr-qc,hep-ph	1	0	Priming black hole perturbations for the strong field
+2612.17325	quant-ph	1	0	An efficient quantum Fourier transform over the symmetric group
+2612.17328	hep-th,cond-mat.str-el	1	0	Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices
+2612.17329	math.CO	1	0	Two-distance embeddings in $\mathbb{R}^d$ with fixed clique covering number
+2612.17330	hep-th	1	0	Instantons in Two-dimensional Yang-Mills from D1-Branes in Dual String Theory
+2612.17337	quant-ph,cond-mat.stat-mech,cond-mat.str-el	1	0	Quantum dynamics of repeated Gutzwiller projection
+2612.17338	math.CO	1	1	Gaussian limit profiles for cut-and-paste processes
+2612.17341	quant-ph	1	0	Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots
+dg-ga/9707008	hep-th	1	0	On nodal sets for Dirac and Laplace operators

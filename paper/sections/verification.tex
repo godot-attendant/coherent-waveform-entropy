@@ -1,0 +1,72 @@
+\clearpage
+\section{Formal scope and reproducibility}\label{sec:verification}
+The \href{\baseurl/tree/v1.0.0}{versioned source} includes the mathematical definitions, a
+\repo{docs/proof-map.md}{proof map}, \repo{docs/declarations.tsv}{declaration index},
+\repo{docs/axioms.txt}{axiom report} and
+\repo{docs/replay.txt}{kernel replay transcript}. The main entry is
+\href{\baseurl/blob/v1.0.0/Wave/Asymptote.lean\#L71}{\texttt{Wave.waveform\_theorem}}.
+It quantifies over a positive real step $h$ with no finite-entropy estimates as hypotheses.
+
+\subsection{What Lean verifies}
+The project uses Lean 4.36.0 and a pinned Mathlib revision.
+Internally most entropy identities use natural logarithms. The public waveform
+results use bits. The formulas below point to representative declarations.
+\begin{center}
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.30\linewidth}>{\raggedright\arraybackslash}p{.34\linewidth}>{\raggedright\arraybackslash}p{.292\linewidth}@{}}
+\toprule
+Mathematical statement & Lean declaration & Scope\\
+\midrule
+Segment costs, \eqref{eq:segment}--\eqref{eq:gram} &
+\lean{Physical}{distance\_eq}, \lean{Physical}{signal\_eq} & Integrals of linear ramps\\[3pt]
+Complex spectra &
+\lean{Ensemble}{uniform\_spectrum}, \lean{Record}{recorded\_spectrum} &
+Given coherent overlaps\\[3pt]
+Theorem~\ref{thm:main} &
+\lean{Result}{affine\_entropy}, \lean{Exponential}{exponential\_affine} &
+Both entropy errors\\[3pt]
+Strict bounds, \eqref{eq:gain}--\eqref{eq:adaptive} &
+\lean{Sharp}{strict\_bracket}, \lean{Sharp}{adaptive\_tail} &
+All finite lengths\\[3pt]
+Rate and uniqueness &
+\lean{Asymptote}{entropy\_per\_time}, \lean{Asymptote}{unique\_asymptote} &
+Limits at fixed $h$\\[3pt]
+Conditional information, \eqref{eq:cmi} &
+\lean{Conditional}{recordCMI\_lub}, \lean{Conditional}{recordCMI\_exp} &
+Block entropy formula\\[3pt]
+Central cut, \eqref{eq:rank} &
+\lean{Bond}{marked\_rank}, \lean{UnmarkedRank}{unmarked\_rank} & Real matrix ranks for both families\\[3pt]
+Residual bound, \eqref{eq:residual} &
+\lean{Residual}{Residual.enclosure} & Positive definite blocks\\[3pt]
+Decimal example &
+\lean{Illustration}{example\_rate\_given\_blocks} &
+Conditional on input bounds\\
+\bottomrule
+\end{tabular}
+\end{center}
+The standard overlap in \eqref{eq:overlap} is a physical input. The code constructs the
+finite spectral decompositions without building bosonic Fock space.
+The angular representation, memory interpretation, Fourier arguments, quadrature, numerical
+matrix construction and execution of interval arithmetic are outside the Lean proof.
+No decimal premise is used to prove Theorem~\ref{thm:main}.
+
+\subsection{How to check the result}
+In a fresh checkout with the pinned toolchain, run
+\begin{quote}\small\ttfamily
+lake exe cache get\\
+python scripts/verify.py --replay
+\end{quote}
+The driver builds the library, checks public declarations against
+\repo{Audit.lean}{\texttt{Audit.lean}}, replays the project declarations with Lean's kernel
+and checks exact arithmetic in the stored summaries. The only axioms used are
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The replay uses the same kernel with the external dependencies already loaded.
+See \repo{numeric/CERTIFICATE.md}{the numerical guide} to recompute the full integer products.
+A separate 320-bit check directly diagonalizes the complete matrices through length eight,
+using a small diagonal perturbation and Weyl's inequality \cite{weyl} to handle multiplicities.
+
+\lheadp{Provenance and limits.}
+The name godot-attendant identifies the publishing account. OpenAI Codex assisted with the
+literature search, derivations, proof development, computation, review and writing.
+The \repo{docs/literature.md}{search record} documents the scope of the comparison.
+This version has no independent peer review. Public release does not establish priority.

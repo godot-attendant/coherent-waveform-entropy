@@ -1,0 +1,59 @@
+\clearpage
+\section{Enclosing entropy without a spectral gap estimate}\label{sec:residual}
+The eigenvalues near zero make a uniform derivative bound for $-x\ln x$ unsuitable.
+Only the \emph{trial} eigenvalues will need a lower cutoff. This section states the analytic
+error bound checked in Lean and explains its use in the separate computations.
+
+\begin{prop}[Residual enclosure]\label{prop:res}
+Let $A$ be a real positive definite $d\times d$ matrix with $\Tr A\le1$.
+Let $Q$ be a real square trial basis, $s\ge\ee$, $1/s\le y_j\le1$, and $Y=\diag(y_j)$.
+Use Frobenius norms and nonnegative bounds
+\[
+ \|Q^\top Q-I\|_F\le\xi<1,\qquad \|Q\|_F\le p,\qquad \|AQ-QY\|_F\le R .
+\]
+Set $F(x)=-x\ln x$, $H_y=\sum_j F(y_j)$ and $\Delta=(\ln s)\,pR$. Then
+\begin{equation}\label{eq:residual}
+ \frac{(1-\xi)H_y-\Delta}{(1+\xi)\ln2}\le H(A)\le
+ \frac{(1+\xi)H_y+\Delta}{(1-\xi)\ln2}.
+\end{equation}
+\end{prop}
+\begin{proof}
+For $0<x\le1$ and $1/s\le y\le1$ we have
+$|F(x)-F(y)|\le(\ln s)|x-y|$.
+If $x\le y$, the identity
+$F(x)-F(y)=(y-x)\ln y+x\ln(y/x)$ gives two terms of opposite sign.
+Their magnitudes are at most $(y-x)\ln s$ and $y-x$, respectively.
+If $y\le x$, exchange $x,y$ and use $-\ln x\le-\ln y$.
+
+Choose $A=U\diag(\lambda_i)U^\top$ and $V=U^\top Q$. Orthogonal invariance and
+cyclicity of trace give
+$\|V^\top V-I\|_F=\|VV^\top-I\|_F\le\xi$, so every row and column sum of the
+weights $V_{ij}^2$ lies in $[1-\xi,1+\xi]$.
+The scalar bound and Cauchy--Schwarz yield
+\[
+ \left|\sum_{ij}V_{ij}^2(F(\lambda_i)-F(y_j))\right|
+ \le(\ln s)\,\|V\|_F\,\|[(\lambda_i-y_j)V_{ij}]\|_F\le\Delta .
+\]
+Both sets of scalar entropies are nonnegative. Bounding the weights from each side and
+converting to bits proves \eqref{eq:residual}.
+\end{proof}
+
+\subsection{Applying the enclosure}
+Order words in complement pairs. The even and odd sectors of
+$G_n=\left(\begin{smallmatrix}A_0&B_0\\ B_0&A_0\end{smallmatrix}\right)$
+are $A_0+B_0$ and $A_0-B_0$. For $M_n$, use count blocks $k=0,\ldots,n$,
+with identical spectra at $k$ and $n-k$. Retain each block's original normalization.
+
+The code \repo{numeric/certify.py}{\texttt{certify.py}} uses 192-bit Arb arithmetic \cite{arb}
+to bound matrix entries on a grid $1/s$, $s=2^{69}$.
+For a rounded block $B/s$ it checks $\|A-B/s\|_F\le e$ with $e=d/s$ or $2d/s$ for a signed sum.
+Floating-point diagonalization proposes $Q=Q_0/t$ with $t=2^{60}$ and $y_j=m_j/s$
+clamped to $[1/s,1]$. Using unbounded integer products it obtains
+\[
+ \xi=\frac{\|Q_0^\top Q_0-t^2I\|_F}{t^2},\qquad
+ p=\frac{\|Q_0\|_F}{t},\qquad
+ R=\frac{\|B Q_0-Q_0\diag(m)\|_F}{st}+e p .
+\]
+The last term follows by submultiplicativity. Square roots, logarithms and the final quotient are
+evaluated with outward bounds. The test $\xi<1/2$ holds throughout. No accuracy assumption on
+the proposed eigensystem enters the enclosure.

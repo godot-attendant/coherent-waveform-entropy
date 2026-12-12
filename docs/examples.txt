@@ -1,0 +1,8 @@
+Exact geometry: 21844 ordered word pairs at lengths 1 through 7.
+Rational reconstruction: 72 integer residual summaries, 24 entropies.
+Per sign, reconstructed: [0.6810644471, 0.6810646864]
+Per unit time: [1.2382989947, 1.2382994298]
+Fourier n=8, 225 nodes after reflection: b in [0.4747236282, 0.4747450577], c in [0.3870606574, 0.3870820868].
+Fourier n=9, 225 nodes after reflection: b in [0.4747236282, 0.4747320142], c in [0.3870606574, 0.3870690434].
+PASS: geometry, dimension counts, residual arithmetic, outward bounds and rounding.
+Conditional on the stored integer norm data and trial entropies. Fourier analysis is a paper proof.

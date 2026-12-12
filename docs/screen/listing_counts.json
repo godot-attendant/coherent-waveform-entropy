@@ -1,0 +1,80 @@
+{
+  "entries": 755,
+  "unique": 597,
+  "excluding_math_CO_only": 485,
+  "unique_with_abstract": 597,
+  "unique_hits": 57,
+  "query": "conjectur|open (?:question|problem)|remains (?:open|unknown)|numerical (?:evidence|support)|unproven|empirical formula",
+  "listings": {
+    "quant-ph": {
+      "url": "https://arxiv.org/list/quant-ph/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "7195b09fc83570c9d51a9b61d7d66d3c65229eab06eb7fa4d6ca7626917d8e94",
+      "count": 176,
+      "with_abstract": 176
+    },
+    "math-ph": {
+      "url": "https://arxiv.org/list/math-ph/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "0cf681e96435bd2dc7058845562f356f18ddc321883c8441a3aec7bd433cd3e5",
+      "count": 69,
+      "with_abstract": 69
+    },
+    "cond-mat.stat-mech": {
+      "url": "https://arxiv.org/list/cond-mat.stat-mech/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "5d8f8b9555af6ea275c5394fbb660c94fb21c4a6537cedb9ea2d2c4e3401eb27",
+      "count": 48,
+      "with_abstract": 48
+    },
+    "hep-th": {
+      "url": "https://arxiv.org/list/hep-th/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "4b779d7d1a14563f72cdfaad105646e5be9d45b05ed88392ee4ae67a2605b7a3",
+      "count": 107,
+      "with_abstract": 107
+    },
+    "gr-qc": {
+      "url": "https://arxiv.org/list/gr-qc/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "3d24e9eeabdf841647e3e497bc06eda7208dd09d04f02e1320349fc24d531195",
+      "count": 83,
+      "with_abstract": 83
+    },
+    "cond-mat.str-el": {
+      "url": "https://arxiv.org/list/cond-mat.str-el/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "02e58be9b3c37e199ecce54574248903853032facf03de1696beaa76c626c5c1",
+      "count": 43,
+      "with_abstract": 43
+    },
+    "cond-mat.quant-gas": {
+      "url": "https://arxiv.org/list/cond-mat.quant-gas/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "6e0f44dd144f81e4d26a774a7df1a6f8d475916f27913c6ba2bb7e79718039ea",
+      "count": 16,
+      "with_abstract": 16
+    },
+    "hep-ph": {
+      "url": "https://arxiv.org/list/hep-ph/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "dfbc5304e60740c35a2064a6be9f614371a1857c009638654775bc00dc79e8e8",
+      "count": 94,
+      "with_abstract": 94
+    },
+    "nlin.SI": {
+      "url": "https://arxiv.org/list/nlin.SI/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "436edec779c2f65b05c5d32a5bee6703c77504c37a2e030e876d21a70e00aedd",
+      "count": 3,
+      "with_abstract": 3
+    },
+    "math.CO": {
+      "url": "https://arxiv.org/list/math.CO/new",
+      "date": "Showing new listings for Friday, 11 December 2026",
+      "sha256": "40a875c59a7b431ccf3d70ef157384081161264d5d0923d2222e81b2835268d8",
+      "count": 116,
+      "with_abstract": 116
+    }
+  }
+}

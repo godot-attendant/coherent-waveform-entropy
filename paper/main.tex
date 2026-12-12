@@ -1,0 +1,93 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=24pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath}
+\usepackage{graphicx,booktabs,array,xcolor,microtype,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{132C46}
+\definecolor{sea}{HTML}{006F70}
+\definecolor{muted}{HTML}{405872}
+\definecolor{blue}{HTML}{28569D}
+\definecolor{faint}{HTML}{C5D4E0}
+\definecolor{wash}{HTML}{E9F5F4}
+\definecolor{warm}{HTML}{A13D12}
+\hypersetup{
+  pdftitle={Entropy of coherent waveforms with independent binary slopes},
+  pdfauthor={godot-attendant},
+  pdfsubject={An affine asymptote with an exponential error and finite bounds on the von Neumann entropy rate},
+  pdfkeywords={quantum information, coherent states, entropy rate, Gram matrices, Lean 4},
+  colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=blue,bookmarksnumbered=true
+}
+\newcommand{\baseurl}{https://github.com/godot-attendant/coherent-waveform-entropy}
+\newcommand{\repo}[2]{\href{\baseurl/blob/v1.0.0/#1}{#2}}
+\newcommand{\lean}[2]{\repo{Wave/#1.lean}{\texttt{\small #2}}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv\kern.09em: #1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\texttt{\small doi:#1}}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\1}{\mathbf 1}
+\newcommand{\Tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Drel}[2]{\mathcal D(#1\Vert #2)}
+\newcommand{\cost}{\mathcal K}
+\newcommand{\avg}[1]{\langle #1\rangle}
+\newcommand{\lheadp}[1]{\par\smallskip\noindent{\bfseries\color{ink}#1}\enspace}
+\newcommand{\markline}[1]{\par\medskip\noindent{\small\sffamily\color{muted}#1}\par}
+\newcommand{\figtext}[2]{\par\noindent{\small\color{muted}\textbf{\color{ink}Figure #1.}\enspace #2\par}}
+\newcommand{\compact}{\setlength{\abovedisplayskip}{8.4pt plus 1pt minus 2pt}\setlength{\belowdisplayskip}{8.4pt plus 1pt minus 2pt}\setlength{\abovedisplayshortskip}{5.5pt}\setlength{\belowdisplayshortskip}{5.5pt}\setlength{\jot}{4.1pt}}
+\newtheoremstyle{paper}{6pt}{6pt}{\normalfont}{}{\bfseries\color{sea}}{.}{.55em}{}
+\theoremstyle{paper}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\renewcommand{\qedsymbol}{\textcolor{sea}{$\square$}}
+\newcommand{\foot}{%
+ \fancyfoot[L]{\sffamily\small\color{muted}godot-attendant\quad\textperiodcentered\quad Research preprint\quad\textperiodcentered\quad v1.0.0}%
+ \fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}}
+\fancypagestyle{articlepage}{
+ \fancyhf{}\foot
+ \fancyhead[L]{\sffamily\small\color{muted}Entropy of coherent waveforms}
+ \fancyhead[R]{\sffamily\small\color{muted}\nouppercase{\leftmark}}
+ \renewcommand{\headrulewidth}{.45pt}
+ \renewcommand{\headrule}{\hbox to\headwidth{\color{faint}\leaders\hrule height \headrulewidth\hfill}}
+}
+\fancypagestyle{firstpage}{
+ \fancyhf{}\foot
+ \fancyfoot[L]{\sffamily\small\color{muted}AI-assisted preprint\quad\textperiodcentered\quad No independent peer review}
+ \renewcommand{\headrulewidth}{0pt}
+}
+\pagestyle{articlepage}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.2ex plus -.25ex minus -.12ex}{1.16ex}{\Large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.65ex plus -.2ex minus -.1ex}{.75ex}{\large\bfseries\color{ink}}}
+\makeatother
+\linespread{1.085}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{3.0pt plus .4pt}
+\setlength{\emergencystretch}{1.25em}
+\setlength{\tabcolsep}{6.2pt}
+\raggedbottom
+\begin{document}
+\compact
+\input{sections/opening}
+\input{sections/theorem}
+\input{sections/gram}
+\input{sections/entropy}
+\input{sections/affinity}
+\input{sections/exponential}
+\input{sections/sharp}
+\input{sections/chain}
+\input{sections/rank}
+\input{sections/intervals}
+\input{sections/residual}
+\appendix
+\input{sections/fourier}
+\input{sections/envelope}
+\input{sections/strip}
+\input{sections/verification}
+\input{sections/references}
+\end{document}

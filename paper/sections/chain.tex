@@ -1,0 +1,55 @@
+\clearpage
+\section{A stationary chain on the word space}\label{sec:chain}
+The recorded Gram matrices have another interpretation. Use the sign labels themselves as a
+product basis of $n$ qubits. Then $M_n$ is a density matrix on this space, and
+\begin{equation}\label{eq:marginals}
+ \Tr_{\text{first }m}\,M_{m+n}=M_n,\qquad
+ \Tr_{\text{last }n}\,M_{m+n}=M_m .
+\end{equation}
+Indeed, in the first trace each pair of prefixes coincides, so \eqref{eq:cut} gives the claim.
+In the second trace, a common suffix can contribute only if the prefix endpoints agree.
+On those entries the suffix factor is $2^{-n}$ and the sum cancels it. Thus all contiguous
+marginals are consistent and invariant under translations. This stationarity concerns the
+auxiliary qubits. The original coherent waveform still starts at a prescribed amplitude.
+
+\begin{prop}[Exact envelope for conditional mutual information]\label{prop:cmi}
+Consider three consecutive blocks $A,B,C$ of lengths $m,n,k$ in the word-space state $M_{m+n+k}$.
+For each fixed $n\ge0$,
+\begin{equation}\label{eq:cmi}
+ \sup_{m,k\ge0} I(A:C\mid B)
+ =\lim_{m\to\infty} I(A:C\mid B)\big|_{k=m}
+ =\eta_n=nr+c-T_n.
+\end{equation}
+This supremum is $c$ for $n=0$ and at most $R_h q_h^{\,n-1}$ for $n\ge1$.
+No finite flanks attain it. Moreover $I(A:C\mid B)=0$ exactly when $m=0$ or $k=0$.
+\end{prop}
+\begin{proof}
+The four block entropies in the definition give
+\[
+ I(A:C\mid B)=T_{n+m}+T_{n+k}-T_n-T_{n+m+k}
+ =\eta_n-\eta_{n+m}-\eta_{n+k}+\eta_{n+m+k}.
+\]
+For $m,k>0$ the difference of the two length-$k$ sums of increments is strictly
+positive, because $v_j>v_{j+m}$ at each index. It vanishes for an empty flank.
+The second expression is strictly below $\eta_n$ since $\eta_{n+m+k}\le\eta_{n+m}$
+and $\eta_{n+k}>0$. Taking $k=m\to\infty$ proves the equality in \eqref{eq:cmi}.
+\end{proof}
+
+\subsection{A second way to recognize the state}
+The following direct representation explains why $c$ has the usual sign for quantum
+excess entropy \cite{gier}. Read the letters in reverse order. Starting from phase $\theta_0$,
+draw independent real Gaussians $\Omega_j\sim\mathcal N(0,6a)$ and
+$\zeta_j\sim\mathcal N(0,a/2)$ at each step. Use the pure qubit
+$2^{-1/2}(1,\ee^{-\ii\phi_j})^\top$, where
+\[
+ \phi_j=\theta_{j-1}+\Omega_j/2+\zeta_j,\qquad
+ \theta_j=\theta_{j-1}+\Omega_j\pmod{2\pi}.
+\]
+For an entry of the product of qubit projectors, let $s_j$ be the difference of the two
+up indicators in this reversed order. Using unwrapped phases in $\sum_j s_j\phi_j$, the coefficient of $\Omega_j$
+is $\sum_{\ell>j}s_\ell+s_j/2=(p+q)/2$, and that of $\zeta_j$ is $s_j=q-p$.
+Here $p,q$ are the segment differences in the original order. The Gaussian characteristic
+functions therefore give precisely $\ee^{-aQ(p,q)}$ per step. Averaging yields $G_n$ for
+$\theta_0=0$ and $M_n$ for an independent uniform initial phase, up to word reversal.
+In particular the latter is a mixture of product states. For the unwrapped emitted phases, adjacent increments have covariance $a$ and variance
+$4a$. This differs from independent phase increments between optical bins \cite{jarzyna}.

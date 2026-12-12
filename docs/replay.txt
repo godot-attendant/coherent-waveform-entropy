@@ -1,0 +1,48 @@
+Wave.Spectral: 41 declarations
+Wave.Gaussian: 7 declarations
+Wave.Words: 53 declarations
+  not a logical declaration (compiler recursion helper): Wave.count._unsafe_rec
+  not a logical declaration (compiler recursion helper): Wave.energy._unsafe_rec
+Wave.Variation: 27 declarations
+Wave.Comparison: 21 declarations
+Wave.DataProcessing: 12 declarations
+Wave.Products: 17 declarations
+Wave.Pinching: 9 declarations
+Wave.Extension: 8 declarations
+Wave.Boundary: 9 declarations
+Wave.Model: 20 declarations
+Wave.PinchDPI: 9 declarations
+Wave.Entropy: 26 declarations
+Wave.Curvature: 12 declarations
+Wave.Strict: 9 declarations
+Wave.Sandwich: 40 declarations
+Wave.Physical: 36 declarations
+  not a logical declaration (compiler recursion helper): Wave.halfDistance._unsafe_rec
+Wave.StrictBounds: 31 declarations
+Wave.Result: 15 declarations
+Wave.ConvexCost: 3 declarations
+Wave.Continuation: 32 declarations
+Wave.LatticeFloor: 26 declarations
+Wave.CoinFloor: 20 declarations
+Wave.Constants: 5 declarations
+Wave.Forgetting: 7 declarations
+Wave.Exponential: 13 declarations
+Wave.Stationary: 3 declarations
+Wave.Conditional: 11 declarations
+Wave.StrictPinch: 5 declarations
+Wave.StrictSteps: 7 declarations
+Wave.StepGain: 12 declarations
+Wave.Sharp: 20 declarations
+Wave.Asymptote: 7 declarations
+Wave.Ensemble: 29 declarations
+Wave.Record: 10 declarations
+Wave.Bond: 26 declarations
+Wave.UnmarkedRank: 61 declarations
+  not a logical declaration (compiler recursion helper): Wave.Bond.area._unsafe_rec
+Wave.Residual: 22 declarations
+Wave.Illustration: 3 declarations
+Wave: 0 declarations
+Compiler-only recursion helpers excluded: 4
+Replaying 720 declarations (576 theorems incl. generated) from 40 Wave modules
+Base imports: #[Init, Mathlib.Analysis.Matrix.Order, Mathlib.Analysis.SpecialFunctions.Log.Deriv, Mathlib.Tactic.Linarith, Mathlib.Tactic.FieldSimp, Mathlib.Tactic.Ring, Mathlib.Tactic.Positivity, Mathlib.Tactic.FunProp, Mathlib.Tactic.NoncommRing, Mathlib.Analysis.SpecialFunctions.Exponential, Mathlib.Data.Fintype.Vector, Mathlib.Data.Vector.Basic, Mathlib.Topology.Algebra.InfiniteSum.NatInt, Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus, Mathlib.Analysis.Calculus.Deriv.Pow, Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform, Mathlib.Analysis.SpecialFunctions.Integrals.Basic, Mathlib.Analysis.SpecificLimits.Basic, Mathlib.Topology.Algebra.InfiniteSum.ENNReal, Mathlib.Analysis.InnerProductSpace.Orthonormal, Mathlib.LinearAlgebra.Matrix.Rank, Mathlib.Data.Int.Interval, Mathlib.LinearAlgebra.Vandermonde, Mathlib.Analysis.Matrix.Normed]
+PASS  Lean.Kernel.Environment.replay accepted every project logic declaration.
